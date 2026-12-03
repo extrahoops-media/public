@@ -1,0 +1,89 @@
+{
+ "episode": 30,
+ "slug": "cejour_30-kobe-62",
+ "publish": "2026-12-20 12:30",
+ "date_tag": "CE JOUR-LÀ · 20 DÉC.",
+ "voice_total_s": 28.7,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "20 décembre 2005. Kobe Bryant contre les Mavericks.",
+   "dur": 3.4,
+   "card": {
+    "fr": "20 DÉCEMBRE 2005",
+    "en": "Kobe vs Dallas"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Après trois quarts-temps : Lakers 95, Dallas 61.",
+   "dur": 3.2,
+   "card": {
+    "fr": "95-61",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Et Kobe, à lui tout seul… 62.",
+   "dur": 1.9,
+   "card": {
+    "fr": "KOBE 62 / MAVS 61",
+    "en": "Kobe outscored Dallas"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Dont 30 dans le troisième quart-temps. Record des Lakers.",
+   "dur": 3.8,
+   "card": {
+    "fr": "30 EN 1 QT",
+    "en": ""
+   }
+  },
+  {
+   "id": "l05",
+   "text": "18 sur 31 au tir, 22 sur 25 aux lancers. En 33 minutes.",
+   "dur": 3.7
+  },
+  {
+   "id": "l06",
+   "text": "Il ne joue pas le quatrième quart-temps.",
+   "dur": 2.7
+  },
+  {
+   "id": "l07",
+   "text": "Plus gros total d'un Laker depuis les 66 de Wilt, en 1969.",
+   "dur": 3.9
+  },
+  {
+   "id": "l08",
+   "text": "Kobe 62, Dallas 61. Son plus grand match ? Commente.",
+   "dur": 3.5
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Kobe Bryant (n°8)",
+  "Dirk Nowitzki"
+ ],
+ "captions": {
+  "instagram_facebook": "Kobe 62, les Mavericks 61.\nPlus gros total d'un Laker depuis les 66 de Wilt, en 1969.\nKobe 62, Dallas 61. Son plus grand match ? Commente.\n#extrahoops #nba #basket #cejourla #kobebryant",
+  "tiktok": "Kobe 62, les Mavericks 61 #nba #basket #cejourla #kobebryant",
+  "youtube_title": "Ce jour-là : Kobe 62, Mavericks 61",
+  "youtube_description": "Kobe 62, les Mavericks 61. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.spokesman.com/stories/2005/dec/21/bryant-scores-30-in-third-finishes-with-62",
+  "https://africa.espn.com/nba/boxscore/_/gameId/251220013",
+  "https://www.basketball-reference.com/boxscores/pbp/200512200LAL.html"
+ ]
+}

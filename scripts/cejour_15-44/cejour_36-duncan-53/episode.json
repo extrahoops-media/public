@@ -1,0 +1,89 @@
+{
+ "episode": 36,
+ "slug": "cejour_36-duncan-53",
+ "publish": "2026-12-26 12:30",
+ "date_tag": "CE JOUR-LÀ · 26 DÉC.",
+ "voice_total_s": 27.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "26 décembre 2001. Tim Duncan met 53 points.",
+   "dur": 2.9,
+   "card": {
+    "fr": "26 DÉCEMBRE 2001",
+    "en": "Tim Duncan"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Son record en carrière. Son seul match à 50.",
+   "dur": 2.9,
+   "card": {
+    "fr": "53",
+    "en": "Career high"
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Contre Dallas. Tim Hardaway égalise à 123 avec un tir à 3.",
+   "dur": 3.9
+  },
+  {
+   "id": "l04",
+   "text": "Prolongation.",
+   "dur": 1.6
+  },
+  {
+   "id": "l05",
+   "text": "Et Steve Nash, à 0,6 seconde de la fin… à 3.",
+   "dur": 2.9,
+   "card": {
+    "fr": "0,6 S",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Dallas gagne 126 à 123.",
+   "dur": 1.6,
+   "card": {
+    "fr": "126-123",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Duncan après le match : en gros, il aurait préféré tout rater et gagner.",
+   "dur": 4.8
+  },
+  {
+   "id": "l08",
+   "text": "Duncan, le joueur le plus sous-coté de l'histoire ? Commente.",
+   "dur": 4.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Tim Duncan",
+  "Steve Nash"
+ ],
+ "captions": {
+  "instagram_facebook": "Duncan : 53 points et défaite.\nDuncan après le match : en gros, il aurait préféré tout rater et gagner.\nDuncan, le joueur le plus sous-coté de l'histoire ? Commente.\n#extrahoops #nba #basket #cejourla #timduncan",
+  "tiktok": "Duncan : 53 points et défaite #nba #basket #cejourla #timduncan",
+  "youtube_title": "Ce jour-là : Duncan : 53 et défaite",
+  "youtube_description": "Duncan : 53 points et défaite. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/boxscores/pbp/200112260SAS.html",
+  "https://basketball.realgm.com/wiretap/148193/San-Antonio-Dallas-Recap",
+  "https://www.statitudes.com/p/on-this-day-dec-26"
+ ]
+}

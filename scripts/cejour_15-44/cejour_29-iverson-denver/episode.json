@@ -1,0 +1,89 @@
+{
+ "episode": 29,
+ "slug": "cejour_29-iverson-denver",
+ "publish": "2026-12-19 12:30",
+ "date_tag": "CE JOUR-LÀ · 19 DÉC.",
+ "voice_total_s": 33.2,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "19 décembre 2006. Philadelphie échange Allen Iverson.",
+   "dur": 3.5,
+   "card": {
+    "fr": "19 DÉCEMBRE 2006",
+    "en": "Allen Iverson traded"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "11 saisons aux Sixers. Premier choix de la draft 1996.",
+   "dur": 3.6
+  },
+  {
+   "id": "l03",
+   "text": "Cette saison-là, il tourne à 31,2 points par match.",
+   "dur": 3.4,
+   "card": {
+    "fr": "31,2 PTS",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Direction Denver. Contre Andre Miller, Joe Smith et deux premiers tours de draft.",
+   "dur": 5.4
+  },
+  {
+   "id": "l05",
+   "text": "Denver réunit les deux meilleurs marqueurs de la ligue. Melo et Iverson.",
+   "dur": 4.8,
+   "card": {
+    "fr": "31,6 + 31,2",
+    "en": "Top 2 scorers"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Sur le papier, imparable.",
+   "dur": 1.7
+  },
+  {
+   "id": "l07",
+   "text": "Sauf que Melo est suspendu 15 matchs. La bagarre, trois jours plus tôt.",
+   "dur": 4.7,
+   "card": {
+    "fr": "SUSPENDU",
+    "en": "Suspended 15 games"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Iverson, top 3 des meneurs de l'histoire ? Commente.",
+   "dur": 3.5
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Allen Iverson (Sixers)",
+  "Allen Iverson (Nuggets)",
+  "Carmelo Anthony"
+ ],
+ "captions": {
+  "instagram_facebook": "Iverson quitte Philly pour Denver.\nSauf que Melo est suspendu 15 matchs. La bagarre, trois jours plus tôt.\nIverson, top 3 des meneurs de l'histoire ? Commente.\n#extrahoops #nba #basket #cejourla #alleniverson",
+  "tiktok": "Iverson quitte Philly pour Denver #nba #basket #cejourla #alleniverson",
+  "youtube_title": "Ce jour-là : Iverson échangé à Denver",
+  "youtube_description": "Iverson quitte Philly pour Denver. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.espn.co.uk/nba/news/story?id=2702501",
+  "https://www.nba.com/nuggets/news/iverson-daily-nuggets-20191219"
+ ]
+}

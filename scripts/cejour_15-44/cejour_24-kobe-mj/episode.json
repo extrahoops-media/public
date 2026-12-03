@@ -1,0 +1,84 @@
+{
+ "episode": 24,
+ "slug": "cejour_24-kobe-mj",
+ "publish": "2026-12-14 12:30",
+ "date_tag": "CE JOUR-LÀ · 14 DÉC.",
+ "voice_total_s": 30.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "14 décembre 2014. Kobe Bryant s'avance sur la ligne des lancers.",
+   "dur": 4.3,
+   "card": {
+    "fr": "14 DÉCEMBRE 2014",
+    "en": "Kobe Bryant"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Deux lancers. Et il dépasse son idole.",
+   "dur": 2.5
+  },
+  {
+   "id": "l03",
+   "text": "Michael Jordan. 32 292 points.",
+   "dur": 2.0,
+   "card": {
+    "fr": "MJ 32 292",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Deuxième quart-temps, à Minnesota. Le match s'arrête.",
+   "dur": 3.5
+  },
+  {
+   "id": "l05",
+   "text": "Kobe devient le 3e meilleur marqueur de l'histoire.",
+   "dur": 3.4,
+   "card": {
+    "fr": "3E",
+    "en": "No. 3 all-time"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Le propriétaire des Wolves lui remet le ballon. Jordan lui envoie ses félicitations.",
+   "dur": 5.6
+  },
+  {
+   "id": "l07",
+   "text": "Le joueur qui a grandi en copiant Jordan… le dépasse sur un lancer franc.",
+   "dur": 4.9
+  },
+  {
+   "id": "l08",
+   "text": "Kobe ou Jordan ? Commente.",
+   "dur": 1.7
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Kobe Bryant",
+  "Michael Jordan"
+ ],
+ "captions": {
+  "instagram_facebook": "Kobe dépasse son idole Jordan.\nLe joueur qui a grandi en copiant Jordan… le dépasse sur un lancer franc.\nKobe ou Jordan ? Commente.\n#extrahoops #nba #basket #cejourla #kobebryant",
+  "tiktok": "Kobe dépasse son idole Jordan #nba #basket #cejourla #kobebryant",
+  "youtube_title": "Ce jour-là : Kobe dépasse Jordan",
+  "youtube_description": "Kobe dépasse son idole Jordan. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.si.com/nba/2014/12/14/kobe-bryant-michael-jordan-nba-scoring-list-third-place-lakers-bulls",
+  "https://www.nba.com/lakers/141214_postgamenumbers"
+ ]
+}

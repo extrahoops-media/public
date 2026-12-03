@@ -1,0 +1,93 @@
+{
+ "episode": 31,
+ "slug": "cejour_31-premier-match",
+ "publish": "2026-12-21 12:30",
+ "date_tag": "CE JOUR-LÀ · 21 DÉC.",
+ "voice_total_s": 28.6,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "21 décembre 1891. Le tout premier match de basket de l'histoire.",
+   "dur": 4.3,
+   "card": {
+    "fr": "21 DÉCEMBRE 1891",
+    "en": "The first game ever"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Springfield, Massachusetts. Un gymnase du YMCA.",
+   "dur": 3.1
+  },
+  {
+   "id": "l03",
+   "text": "James Naismith écrit 13 règles pour occuper une classe qui s'ennuie.",
+   "dur": 4.5,
+   "card": {
+    "fr": "13 RÈGLES",
+    "en": "13 rules"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Deux paniers à pêches cloués au balcon. À 3,05 mètres.",
+   "dur": 3.6,
+   "card": {
+    "fr": "3,05 M",
+    "en": "10 feet"
+   }
+  },
+  {
+   "id": "l05",
+   "text": "La même hauteur qu'aujourd'hui.",
+   "dur": 2.1
+  },
+  {
+   "id": "l06",
+   "text": "18 élèves. 9 contre 9.",
+   "dur": 1.6,
+   "card": {
+    "fr": "9 VS 9",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Score final : 1 à 0. Un seul panier dans tout le match.",
+   "dur": 3.7,
+   "card": {
+    "fr": "1-0",
+    "en": "Final score"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Signé William Chase. Tu connaissais ? Commente.",
+   "dur": 3.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "James Naismith (archive)"
+ ],
+ "captions": {
+  "instagram_facebook": "Le premier match de basket : 1-0.\nScore final : 1 à 0. Un seul panier dans tout le match.\nSigné William Chase. Tu connaissais ? Commente.\n#extrahoops #nba #basket #cejourla #histoiredubasket",
+  "tiktok": "Le premier match de basket : 1-0 #nba #basket #cejourla #histoiredubasket",
+  "youtube_title": "Ce jour-là : Le tout premier match",
+  "youtube_description": "Le premier match de basket : 1-0. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/celebrating-125th-anniversary-basketball",
+  "https://www.history.com/this-day-in-history/december-21/basketball-invention-james-naismith",
+  "https://www.massmoments.org/moment-details/first-game-of-basketball-played-in-springfield.html",
+  "https://basketballplayers.omeka.net/exhibits/show/william-r--chase/the-first-game"
+ ]
+}

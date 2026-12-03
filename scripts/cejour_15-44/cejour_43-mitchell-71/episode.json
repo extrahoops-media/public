@@ -1,0 +1,88 @@
+{
+ "episode": 43,
+ "slug": "cejour_43-mitchell-71",
+ "publish": "2027-01-02 12:30",
+ "date_tag": "CE JOUR-LÀ · 2 JANV.",
+ "voice_total_s": 28.8,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "2 janvier 2023. Cleveland perd de 21 points contre Chicago.",
+   "dur": 3.9,
+   "card": {
+    "fr": "-21",
+    "en": "Down 21"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Donovan Mitchell ne lâche rien.",
+   "dur": 2.1
+  },
+  {
+   "id": "l03",
+   "text": "Fin du match : il rate un lancer exprès, prend son rebond, égalise.",
+   "dur": 4.5
+  },
+  {
+   "id": "l04",
+   "text": "Le même coup que Luka, six jours plus tôt.",
+   "dur": 2.8
+  },
+  {
+   "id": "l05",
+   "text": "Prolongation. Cleveland gagne 145 à 134.",
+   "dur": 2.7,
+   "card": {
+    "fr": "145-134",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Mitchell : 71 points. Et 11 passes.",
+   "dur": 2.3,
+   "card": {
+    "fr": "71",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Record des Cavs. L'ancien : 57, LeBron et Kyrie.",
+   "dur": 3.2
+  },
+  {
+   "id": "l08",
+   "text": "Le plus gros total depuis les 81 de Kobe. Luka ou Mitchell ? Commente.",
+   "dur": 4.7,
+   "card": {
+    "fr": "DEPUIS KOBE 81",
+    "en": "Most since Kobe's 81"
+   }
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Donovan Mitchell"
+ ],
+ "captions": {
+  "instagram_facebook": "Donovan Mitchell : 71 points.\nRecord des Cavs. L'ancien : 57, LeBron et Kyrie.\nLe plus gros total depuis les 81 de Kobe. Luka ou Mitchell ? Commente.\n#extrahoops #nba #basket #cejourla #cavs",
+  "tiktok": "Donovan Mitchell : 71 points #nba #basket #cejourla #cavs",
+  "youtube_title": "Ce jour-là : Mitchell : 71 points",
+  "youtube_description": "Donovan Mitchell : 71 points. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/cavaliers/news/recap-bulls-230102",
+  "https://m.washingtontimes.com/news/2023/jan/2/donovan-mitchell-scores-71-points-as-cavs-beat-bul/",
+  "https://www.ksat.com/sports/2023/01/03/mitchell-scores-71-points-cavs-beat-bulls-145-134-in-ot/"
+ ]
+}

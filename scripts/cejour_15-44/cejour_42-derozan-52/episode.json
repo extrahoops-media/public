@@ -1,0 +1,88 @@
+{
+ "episode": 42,
+ "slug": "cejour_42-derozan-52",
+ "publish": "2027-01-01 12:30",
+ "date_tag": "CE JOUR-LÀ · 1 JANV.",
+ "voice_total_s": 25.4,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "1er janvier 2018. DeMar DeRozan commence l'année fort.",
+   "dur": 3.6,
+   "card": {
+    "fr": "1ER JANVIER 2018",
+    "en": "DeMar DeRozan"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Contre Milwaukee : 52 points.",
+   "dur": 1.9,
+   "card": {
+    "fr": "52",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "17 sur 29 au tir. 13 sur 13 aux lancers.",
+   "dur": 2.7
+  },
+  {
+   "id": "l04",
+   "text": "Son ancien record ? 45.",
+   "dur": 1.6
+  },
+  {
+   "id": "l05",
+   "text": "Prolongation. Toronto gagne 131 à 127.",
+   "dur": 2.5,
+   "card": {
+    "fr": "131-127",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Record des Raptors. L'ancien : 51. Terrence Ross… et Vince Carter.",
+   "dur": 4.4,
+   "card": {
+    "fr": "52 > 51",
+    "en": "Raptors record"
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Premier jour de l'année, et il efface Vince Carter.",
+   "dur": 3.4
+  },
+  {
+   "id": "l08",
+   "text": "Meilleur Raptor de l'histoire ? Commente.",
+   "dur": 2.7
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "DeMar DeRozan",
+  "Vince Carter"
+ ],
+ "captions": {
+  "instagram_facebook": "DeRozan : 52 points le 1er janvier.\nPremier jour de l'année, et il efface Vince Carter.\nMeilleur Raptor de l'histoire ? Commente.\n#extrahoops #nba #basket #cejourla #raptors",
+  "tiktok": "DeRozan : 52 points le 1er janvier #nba #basket #cejourla #raptors",
+  "youtube_title": "Ce jour-là : DeRozan : 52 le 1er janvier",
+  "youtube_description": "DeRozan : 52 points le 1er janvier. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.espn.com.au/nba/story/_/id/21937827/demar-derozan-sets-toronto-raptors-record-52-points-win-over",
+  "https://www.cbssports.com/nba/gametracker/recap/NBA_20180101_MIL@TOR"
+ ]
+}

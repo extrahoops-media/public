@@ -1,0 +1,88 @@
+{
+ "episode": 44,
+ "slug": "cejour_44-curry-62",
+ "publish": "2027-01-03 12:30",
+ "date_tag": "CE JOUR-LÀ · 3 JANV.",
+ "voice_total_s": 25.6,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "3 janvier 2021. Stephen Curry, 32 ans, contre Portland.",
+   "dur": 3.7,
+   "card": {
+    "fr": "3 JANVIER 2021",
+    "en": "Stephen Curry"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "31 points en première mi-temps.",
+   "dur": 2.1
+  },
+  {
+   "id": "l03",
+   "text": "31 points en deuxième.",
+   "dur": 1.6,
+   "card": {
+    "fr": "31 + 31",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "62 points. Record de sa carrière.",
+   "dur": 2.2,
+   "card": {
+    "fr": "62",
+    "en": "Career high"
+   }
+  },
+  {
+   "id": "l05",
+   "text": "18 sur 31 au tir, 8 à 3 points, 18 sur 19 aux lancers. En 36 minutes.",
+   "dur": 4.6
+  },
+  {
+   "id": "l06",
+   "text": "Seuls Curry et Kobe ont mis au moins 62 en 36 minutes ou moins.",
+   "dur": 4.2,
+   "card": {
+    "fr": "CURRY + KOBE",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Golden State gagne 137 à 122.",
+   "dur": 1.9
+  },
+  {
+   "id": "l08",
+   "text": "Le plus grand match de Curry ? Commente.",
+   "dur": 2.7
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Stephen Curry"
+ ],
+ "captions": {
+  "instagram_facebook": "Curry : 31 + 31 = 62.\nGolden State gagne 137 à 122.\nLe plus grand match de Curry ? Commente.\n#extrahoops #nba #basket #cejourla #stephencurry",
+  "tiktok": "Curry : 31 + 31 = 62 #nba #basket #cejourla #stephencurry",
+  "youtube_title": "Ce jour-là : Curry : 62 points",
+  "youtube_description": "Curry : 31 + 31 = 62. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.cbssports.com/nba/news/stephen-curry-issues-loud-reminder-with-career-high-62-points-joins-kobe-bryant-in-exclusive-nba-territory",
+  "https://www.si.com/nba/2021/01/04/steph-curry-career-high-62-points-warriors-beat-trail-blazers",
+  "https://www.nba.com/warriors/news-blogs/stephen-curry-62-points-20210104"
+ ]
+}

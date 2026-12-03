@@ -1,0 +1,91 @@
+{
+ "episode": 41,
+ "slug": "cejour_41-lebron-43",
+ "publish": "2026-12-31 12:30",
+ "date_tag": "CE JOUR-LÀ · 31 DÉC.",
+ "voice_total_s": 26.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "31 décembre 2021. La veille, LeBron James a fêté ses 37 ans.",
+   "dur": 4.0,
+   "card": {
+    "fr": "31 DÉCEMBRE 2021",
+    "en": "LeBron James, 37"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Contre Portland : 43 points, 14 rebonds.",
+   "dur": 2.7,
+   "card": {
+    "fr": "43 + 14",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "16 sur 26 au tir. En seulement 29 minutes.",
+   "dur": 2.8,
+   "card": {
+    "fr": "29 MIN",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Plus vieux joueur de l'histoire à 40 points et 14 rebonds.",
+   "dur": 3.9,
+   "card": {
+    "fr": "LE PLUS VIEUX",
+    "en": "Oldest ever"
+   }
+  },
+  {
+   "id": "l05",
+   "text": "Et plus vieux joueur à 40 points en moins de 30 minutes.",
+   "dur": 3.7
+  },
+  {
+   "id": "l06",
+   "text": "Lakers 139, Portland 106.",
+   "dur": 1.7,
+   "card": {
+    "fr": "139-106",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Il finit l'année comme un gamin.",
+   "dur": 2.1
+  },
+  {
+   "id": "l08",
+   "text": "LeBron, le roi de la longévité ? Commente.",
+   "dur": 2.8
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "LeBron James"
+ ],
+ "captions": {
+  "instagram_facebook": "LeBron : 43 points à 37 ans.\nIl finit l'année comme un gamin.\nLeBron, le roi de la longévité ? Commente.\n#extrahoops #nba #basket #cejourla #lebronjames",
+  "tiktok": "LeBron : 43 points à 37 ans #nba #basket #cejourla #lebronjames",
+  "youtube_title": "Ce jour-là : LeBron : 43 à 37 ans",
+  "youtube_description": "LeBron : 43 points à 37 ans. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://africa.espn.com/nba/story/_/id/32972055/los-angeles-lakers-lebron-james-scores-season-high-43-blowout-win-blazers",
+  "https://www.cbssports.com/nba/news/lakers-lebron-james-becomes-oldest-player-since-michael-jordan-to-record-40-points-and-10-rebounds-in-a-game"
+ ]
+}

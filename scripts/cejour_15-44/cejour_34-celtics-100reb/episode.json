@@ -1,0 +1,89 @@
+{
+ "episode": 34,
+ "slug": "cejour_34-celtics-100reb",
+ "publish": "2026-12-24 12:30",
+ "date_tag": "CE JOUR-LÀ · 24 DÉC.",
+ "voice_total_s": 25.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "24 décembre 1960. Veille de Noël à Boston.",
+   "dur": 2.8,
+   "card": {
+    "fr": "24 DÉCEMBRE 1960",
+    "en": "Christmas Eve"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Les Celtics écrasent Detroit, 150 à 106.",
+   "dur": 2.7,
+   "card": {
+    "fr": "150-106",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Bill Russell : 29 rebonds.",
+   "dur": 1.7
+  },
+  {
+   "id": "l04",
+   "text": "Bob Cousy 25 points, Frank Ramsey 23, Sam Jones 21.",
+   "dur": 3.4
+  },
+  {
+   "id": "l05",
+   "text": "Mais la stat folle, c'est le total d'équipe.",
+   "dur": 2.9
+  },
+  {
+   "id": "l06",
+   "text": "Plus de 100 rebonds en un seul match.",
+   "dur": 2.5,
+   "card": {
+    "fr": "100+ REBONDS",
+    "en": "100+ team rebounds"
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Depuis 1962, aucune équipe n'a atteint 100 rebonds.",
+   "dur": 3.4,
+   "card": {
+    "fr": "DEPUIS 1962",
+    "en": "Never again since 1962"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Aujourd'hui, une équipe en prend combien ? Commente.",
+   "dur": 3.5
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Bill Russell",
+  "Bob Cousy"
+ ],
+ "captions": {
+  "instagram_facebook": "Celtics : plus de 100 rebonds.\nDepuis 1962, aucune équipe n'a atteint 100 rebonds.\nAujourd'hui, une équipe en prend combien ? Commente.\n#extrahoops #nba #basket #cejourla #celtics",
+  "tiktok": "Celtics : plus de 100 rebonds #nba #basket #cejourla #celtics",
+  "youtube_title": "Ce jour-là : Celtics : 100+ rebonds",
+  "youtube_description": "Celtics : plus de 100 rebonds. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/most-rebounds-by-a-team-in-an-nba-game",
+  "https://www.basketball-reference.com/boxscores/196012240BOS.html",
+  "https://statmuse.com/nba/ask/most-rebounds-by-team-in-one-game-ever"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "episode": 37,
+ "slug": "cejour_37-luka-60-21-10",
+ "publish": "2026-12-27 12:30",
+ "date_tag": "CE JOUR-LÀ · 27 DÉC.",
+ "voice_total_s": 32.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "27 décembre 2022. Dallas perd de 9 contre les Knicks. Il reste 33 secondes.",
+   "dur": 5.0,
+   "card": {
+    "fr": "-9 / 33 S",
+    "en": "Down 9, 33 seconds left"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Dans cette situation, les équipes avaient perdu 13 884 fois sur 13 884.",
+   "dur": 4.7,
+   "card": {
+    "fr": "0 - 13 884",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Luka Doncic rate son deuxième lancer. Exprès.",
+   "dur": 3.0
+  },
+  {
+   "id": "l04",
+   "text": "Il prend son propre rebond. Marque. Égalité.",
+   "dur": 2.9
+  },
+  {
+   "id": "l05",
+   "text": "Prolongation. Dallas gagne 126 à 121.",
+   "dur": 2.5,
+   "card": {
+    "fr": "126-121",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Sa ligne : 60 points, 21 rebonds, 10 passes.",
+   "dur": 2.9,
+   "card": {
+    "fr": "60-21-10",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Premier 60-20-10 de l'histoire NBA.",
+   "dur": 2.3,
+   "card": {
+    "fr": "1ER",
+    "en": "First 60-20-10 ever"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Six jours plus tard, quelqu'un refait le même coup. Reste là. Le plus fou : Luka ? Commente.",
+   "dur": 6.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Luka Doncic"
+ ],
+ "captions": {
+  "instagram_facebook": "Luka : 60-21-10, une première.\nPremier 60-20-10 de l'histoire NBA.\nSix jours plus tard, quelqu'un refait le même coup. Reste là. Le plus fou : Luka ? Commente.\n#extrahoops #nba #basket #cejourla #lukadoncic",
+  "tiktok": "Luka : 60-21-10, une première #nba #basket #cejourla #lukadoncic",
+  "youtube_title": "Ce jour-là : Luka : 60-21-10",
+  "youtube_description": "Luka : 60-21-10, une première. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.cbssports.com/nba/news/luka-doncic-destroys-knicks-in-unprecedented-fashion-seven-numbers-to-know-from-mavericks-stars-mvp-night",
+  "https://www.fox4news.com/sports/doncic-has-60-21-10-rallies-mavs-to-wild-ot-win-over-knicks"
+ ]
+}
