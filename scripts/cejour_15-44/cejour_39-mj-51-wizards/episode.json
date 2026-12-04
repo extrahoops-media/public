@@ -1,0 +1,92 @@
+{
+ "episode": 39,
+ "slug": "cejour_39-mj-51-wizards",
+ "publish": "2026-12-29 12:30",
+ "date_tag": "CE JOUR-LÀ · 29 DÉC.",
+ "voice_total_s": 26.4,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "27 décembre 2001. Michael Jordan, 38 ans, met 6 points.",
+   "dur": 3.7,
+   "card": {
+    "fr": "6 PTS",
+    "en": "Michael Jordan, 38"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Fin de sa série de 866 matchs d'affilée à au moins 10 points.",
+   "dur": 4.1,
+   "card": {
+    "fr": "866",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Tout le monde se dit : il est fini.",
+   "dur": 2.3
+  },
+  {
+   "id": "l04",
+   "text": "Deux jours plus tard, le 29 décembre, contre Charlotte.",
+   "dur": 3.7,
+   "card": {
+    "fr": "29 DÉCEMBRE 2001",
+    "en": ""
+   }
+  },
+  {
+   "id": "l05",
+   "text": "34 points à la mi-temps.",
+   "dur": 1.6
+  },
+  {
+   "id": "l06",
+   "text": "51 au total. 21 sur 38 au tir.",
+   "dur": 2.0,
+   "card": {
+    "fr": "51",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Son 31e et dernier match à 50 points. Avec les Wizards.",
+   "dur": 3.7,
+   "card": {
+    "fr": "31E ET DERNIER",
+    "en": "Last 50-point game"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Jordan aux Wizards, ça compte ? Commente.",
+   "dur": 2.7
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Michael Jordan (Wizards)"
+ ],
+ "captions": {
+  "instagram_facebook": "Jordan : 51 points à 38 ans.\nSon 31e et dernier match à 50 points. Avec les Wizards.\nJordan aux Wizards, ça compte ? Commente.\n#extrahoops #nba #basket #cejourla #michaeljordan",
+  "tiktok": "Jordan : 51 points à 38 ans #nba #basket #cejourla #michaeljordan",
+  "youtube_title": "Ce jour-là : Jordan, 51 pts à 38 ans",
+  "youtube_description": "Jordan : 51 points à 38 ans. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://basketball.realgm.com/wiretap-amp/148366/Jordan-scores-51--Wizards-rip-Hornets",
+  "https://www.foxsports.com/stories/nba/tbt-15-years-ago-michael-jordan-scored-51-points-at-age-38",
+  "https://www.nba.com/news/legendary-moments-michael-jordan-double-figures-streak"
+ ]
+}

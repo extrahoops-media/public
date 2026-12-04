@@ -1,0 +1,92 @@
+{
+ "episode": 18,
+ "slug": "cejour_18-shaq-0-11",
+ "publish": "2026-12-08 12:30",
+ "date_tag": "CE JOUR-LÀ · 8 DÉC.",
+ "voice_total_s": 31.7,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "8 décembre 2000. Shaquille O'Neal se présente sur la ligne des lancers.",
+   "dur": 4.7,
+   "card": {
+    "fr": "8 DÉCEMBRE 2000",
+    "en": "Shaquille O'Neal"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Premier lancer : raté. Deuxième : raté.",
+   "dur": 2.6
+  },
+  {
+   "id": "l03",
+   "text": "Il en tente 11. Il en rate… 11.",
+   "dur": 2.1,
+   "card": {
+    "fr": "0/11",
+    "en": "0 for 11"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Record NBA : le plus de lancers tentés sans en mettre un seul.",
+   "dur": 4.1,
+   "card": {
+    "fr": "RECORD NBA",
+    "en": "Most FTA, no make"
+   }
+  },
+  {
+   "id": "l05",
+   "text": "L'ancien record ? 0 sur 10. Wilt Chamberlain, en 1960.",
+   "dur": 3.6,
+   "card": {
+    "fr": "WILT 0/10",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Le pire ? Au tir, Shaq met 26 points. 13 sur 24.",
+   "dur": 3.2
+  },
+  {
+   "id": "l07",
+   "text": "Seattle gagne 103 à 95. Chez les Lakers.",
+   "dur": 2.7,
+   "card": {
+    "fr": "103-95",
+    "en": ""
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Après le match : j'ai sûrement trop forcé. Pire tireur de lancers de l'histoire ? Commente.",
+   "dur": 6.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Shaquille O'Neal"
+ ],
+ "captions": {
+  "instagram_facebook": "Shaq : 0 sur 11 aux lancers.\nSeattle gagne 103 à 95. Chez les Lakers.\nAprès le match : j'ai sûrement trop forcé. Pire tireur de lancers de l'histoire ? Commente.\n#extrahoops #nba #basket #cejourla #shaq",
+  "tiktok": "Shaq : 0 sur 11 aux lancers #nba #basket #cejourla #shaq",
+  "youtube_title": "Ce jour-là : Shaq : 0/11 aux lancers",
+  "youtube_description": "Shaq : 0 sur 11 aux lancers. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.espn.com/nba/2001/20001208/recap/sealal.html",
+  "https://www.basketball-reference.com/boxscores/200012080LAL.html",
+  "https://www.heraldnet.com/sports/sonics-hand-lakers-another-defeat"
+ ]
+}

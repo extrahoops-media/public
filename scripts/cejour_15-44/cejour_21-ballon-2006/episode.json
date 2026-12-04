@@ -1,0 +1,85 @@
+{
+ "episode": 21,
+ "slug": "cejour_21-ballon-2006",
+ "publish": "2026-12-11 12:30",
+ "date_tag": "CE JOUR-LÀ · 11 DÉC.",
+ "voice_total_s": 35.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "11 décembre 2006. La NBA avoue une erreur. Sur le ballon.",
+   "dur": 3.8,
+   "card": {
+    "fr": "11 DÉCEMBRE 2006",
+    "en": "The new ball"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Cette saison-là, fini le cuir. Place à un ballon synthétique.",
+   "dur": 4.1
+  },
+  {
+   "id": "l03",
+   "text": "Les joueurs détestent. Collant quand il est sec, glissant quand il est mouillé.",
+   "dur": 5.3
+  },
+  {
+   "id": "l04",
+   "text": "Pire : il leur coupe les doigts. Steve Nash et Jason Kidd se plaignent.",
+   "dur": 4.7
+  },
+  {
+   "id": "l05",
+   "text": "David Stern cède. Retour au cuir le 1er janvier 2007.",
+   "dur": 3.5,
+   "card": {
+    "fr": "RETOUR AU CUIR",
+    "en": "Back to leather"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Sa phrase : la stat la plus importante, c'est l'avis de nos joueurs.",
+   "dur": 4.5
+  },
+  {
+   "id": "l07",
+   "text": "Le ballon du futur aura tenu quelques mois.",
+   "dur": 2.9,
+   "card": {
+    "fr": "QUELQUES MOIS",
+    "en": ""
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Un truc que la NBA devrait changer aujourd'hui ? Commente.",
+   "dur": 3.9
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Steve Nash",
+  "David Stern"
+ ],
+ "captions": {
+  "instagram_facebook": "La NBA abandonne son nouveau ballon.\nLe ballon du futur aura tenu quelques mois.\nUn truc que la NBA devrait changer aujourd'hui ? Commente.\n#extrahoops #nba #basket #cejourla #nbahistory",
+  "tiktok": "La NBA abandonne son nouveau ballon #nba #basket #cejourla #nbahistory",
+  "youtube_title": "Ce jour-là : Le ballon raté de la NBA",
+  "youtube_description": "La NBA abandonne son nouveau ballon. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.npr.org/2006/12/11/6611613/bowing-to-complaints-nba-scraps-new-ball",
+  "https://basketball.realgm.com/wiretap-amp/181067/NBA-Announces-Ball-Change",
+  "https://www.nba.com/history/this-date-dec"
+ ]
+}

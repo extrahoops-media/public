@@ -1,0 +1,89 @@
+{
+ "episode": 38,
+ "slug": "cejour_38-holiday",
+ "publish": "2026-12-28 12:30",
+ "date_tag": "CE JOUR-LÀ · 28 DÉC.",
+ "voice_total_s": 30.2,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "28 décembre 2019. Une première dans l'histoire NBA.",
+   "dur": 3.4,
+   "card": {
+    "fr": "28 DÉCEMBRE 2019",
+    "en": "An NBA first"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Trois frères dans le même match.",
+   "dur": 2.1,
+   "card": {
+    "fr": "3 FRÈRES",
+    "en": "Three brothers"
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Jrue Holiday avec New Orleans. Aaron et Justin avec Indiana.",
+   "dur": 4.0
+  },
+  {
+   "id": "l04",
+   "text": "Troisième quart-temps : les trois sont sur le terrain en même temps.",
+   "dur": 4.5
+  },
+  {
+   "id": "l05",
+   "text": "Meilleur marqueur du match ? Aaron, le plus jeune. 25 points.",
+   "dur": 4.1,
+   "card": {
+    "fr": "AARON 25",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Jrue : 20. Justin : 0.",
+   "dur": 1.6
+  },
+  {
+   "id": "l07",
+   "text": "Mais c'est l'équipe de Jrue qui gagne, 120 à 98.",
+   "dur": 3.2,
+   "card": {
+    "fr": "120-98",
+    "en": ""
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Le repas de famille a dû être tendu. Meilleure fratrie NBA ? Commente.",
+   "dur": 4.7
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Jrue Holiday",
+  "Aaron Holiday",
+  "Justin Holiday"
+ ],
+ "captions": {
+  "instagram_facebook": "Trois frères dans le même match.\nMais c'est l'équipe de Jrue qui gagne, 120 à 98.\nLe repas de famille a dû être tendu. Meilleure fratrie NBA ? Commente.\n#extrahoops #nba #basket #cejourla #jrueholiday",
+  "tiktok": "Trois frères dans le même match #nba #basket #cejourla #jrueholiday",
+  "youtube_title": "Ce jour-là : Les 3 frères Holiday",
+  "youtube_description": "Trois frères dans le même match. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/holiday-brothers-nba-record-same-game",
+  "https://africa.espn.com/nba/story/_/id/28384731/justin-jrue-aaron-holiday-appear-same-game-make-nba-history"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "episode": 15,
+ "slug": "cejour_15-klay60",
+ "publish": "2026-12-05 12:30",
+ "date_tag": "CE JOUR-LÀ · 5 DÉC.",
+ "voice_total_s": 32.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "5 décembre 2016. Klay Thompson va faire un truc jamais vu.",
+   "dur": 3.9,
+   "card": {
+    "fr": "5 DÉCEMBRE 2016",
+    "en": "Klay Thompson"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Contre Indiana, il a déjà 40 points à la mi-temps.",
+   "dur": 3.3,
+   "card": {
+    "fr": "40 PTS À LA MI-TEMPS",
+    "en": "40 at halftime"
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Troisième quart-temps : 50. Puis 60.",
+   "dur": 2.4,
+   "card": {
+    "fr": "60 POINTS",
+    "en": "60 points"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Et à 2 minutes 28 de la fin du troisième, il s'assoit. Pour de bon.",
+   "dur": 4.5
+  },
+  {
+   "id": "l05",
+   "text": "21 sur 33 au tir, 8 paniers à 3. Warriors 142, Pacers 106.",
+   "dur": 3.9,
+   "card": {
+    "fr": "142-106",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "60 points en 29 minutes. Personne ne l'avait jamais fait en moins de 30.",
+   "dur": 4.8,
+   "card": {
+    "fr": "29 MIN",
+    "en": "First 60 in under 30 min"
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Son ancien record ? 52.",
+   "dur": 1.6
+  },
+  {
+   "id": "l08",
+   "text": "S'il avait joué le dernier quart, il en mettait combien ? Dis-le en commentaire.",
+   "dur": 5.3
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Klay Thompson"
+ ],
+ "captions": {
+  "instagram_facebook": "Klay : 60 pts en 29 min.\nSon ancien record ? 52.\nS'il avait joué le dernier quart, il en mettait combien ? Dis-le en commentaire.\n#extrahoops #nba #basket #cejourla #klaythompson",
+  "tiktok": "Klay : 60 pts en 29 min #nba #basket #cejourla #klaythompson",
+  "youtube_title": "Ce jour-là : Klay Thompson",
+  "youtube_description": "Klay : 60 pts en 29 min. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/warriors/gameday/20161205/recap",
+  "https://www.espn.com/blog/statsinfo/post/_/id/127033/klay-thompson-scored-60-was-on-a-100-point-pace"
+ ]
+}

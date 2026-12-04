@@ -1,0 +1,88 @@
+{
+ "episode": 28,
+ "slug": "cejour_28-kobe-8-24",
+ "publish": "2026-12-18 12:30",
+ "date_tag": "CE JOUR-LÀ · 18 DÉC.",
+ "voice_total_s": 26.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "18 décembre 2017. Les Lakers retirent le maillot de Kobe Bryant.",
+   "dur": 4.3,
+   "card": {
+    "fr": "18 DÉCEMBRE 2017",
+    "en": "Kobe Bryant"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Pas un. Deux.",
+   "dur": 1.6,
+   "card": {
+    "fr": "8 + 24",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Le 8. Trois titres.",
+   "dur": 1.6
+  },
+  {
+   "id": "l04",
+   "text": "Le 24. Deux titres.",
+   "dur": 1.6
+  },
+  {
+   "id": "l05",
+   "text": "Premier joueur NBA à voir deux numéros retirés par la même franchise.",
+   "dur": 4.6,
+   "card": {
+    "fr": "2 NUMÉROS",
+    "en": "Two numbers retired"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "33 643 points. Record des Lakers.",
+   "dur": 2.2,
+   "card": {
+    "fr": "33 643",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Ce soir-là, les Lakers perdent en prolongation contre Golden State. Personne n'en parle.",
+   "dur": 5.9
+  },
+  {
+   "id": "l08",
+   "text": "Team 8 ou team 24 ? Commente.",
+   "dur": 1.9
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Kobe Bryant (n°8)",
+  "Kobe Bryant (n°24)"
+ ],
+ "captions": {
+  "instagram_facebook": "Kobe : le 8 ET le 24 retirés.\nCe soir-là, les Lakers perdent en prolongation contre Golden State. Personne n'en parle.\nTeam 8 ou team 24 ? Commente.\n#extrahoops #nba #basket #cejourla #kobebryant",
+  "tiktok": "Kobe : le 8 ET le 24 retirés #nba #basket #cejourla #kobebryant",
+  "youtube_title": "Ce jour-là : Kobe : deux maillots retirés",
+  "youtube_description": "Kobe : le 8 ET le 24 retirés. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.si.com/nba/2017/12/18/kobe-bryant-los-angeles-lakers-jersey-retirement-staples-center",
+  "https://www.cbssports.com/nba/news/kobe-bryant-jersey-retirement-lakers-hang-no-8-no-24-in-staples-center-rafters"
+ ]
+}

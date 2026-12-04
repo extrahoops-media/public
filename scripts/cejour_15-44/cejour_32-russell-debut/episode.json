@@ -1,0 +1,88 @@
+{
+ "episode": 32,
+ "slug": "cejour_32-russell-debut",
+ "publish": "2026-12-22 12:30",
+ "date_tag": "CE JOUR-LÀ · 22 DÉC.",
+ "voice_total_s": 28.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "22 décembre 1956. Bill Russell joue son premier match NBA.",
+   "dur": 3.9,
+   "card": {
+    "fr": "22 DÉCEMBRE 1956",
+    "en": "Bill Russell debut"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "En retard sur la saison : il revenait des Jeux olympiques. Avec l'or.",
+   "dur": 4.6
+  },
+  {
+   "id": "l03",
+   "text": "21 minutes. 6 points, 16 rebonds.",
+   "dur": 2.2
+  },
+  {
+   "id": "l04",
+   "text": "3 sur 11 au tir. 0 sur 4 aux lancers.",
+   "dur": 2.5,
+   "card": {
+    "fr": "0/4",
+    "en": ""
+   }
+  },
+  {
+   "id": "l05",
+   "text": "Boston bat quand même les Hawks, 95 à 93.",
+   "dur": 2.7
+  },
+  {
+   "id": "l06",
+   "text": "Sa saison rookie : 19,6 rebonds par match.",
+   "dur": 2.8,
+   "card": {
+    "fr": "19,6 REB",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Et le premier de ses 11 titres.",
+   "dur": 2.1,
+   "card": {
+    "fr": "11 BAGUES",
+    "en": "11 rings"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "La légende commence par un 0 sur 4. Russell, le vrai GOAT ? Commente.",
+   "dur": 4.6
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Bill Russell"
+ ],
+ "captions": {
+  "instagram_facebook": "Bill Russell : des débuts à 0/4.\nEt le premier de ses 11 titres.\nLa légende commence par un 0 sur 4. Russell, le vrai GOAT ? Commente.\n#extrahoops #nba #basket #cejourla #billrussell",
+  "tiktok": "Bill Russell : des débuts à 0/4 #nba #basket #cejourla #billrussell",
+  "youtube_title": "Ce jour-là : Les débuts de Bill Russell",
+  "youtube_description": "Bill Russell : des débuts à 0/4. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/boxscores/195612220BOS.html",
+  "https://sports.yahoo.com/day-boston-bill-russell-jack-090020260.html",
+  "https://thescore.com/nba/news/664023"
+ ]
+}

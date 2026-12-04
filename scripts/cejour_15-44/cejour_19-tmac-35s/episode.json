@@ -1,0 +1,89 @@
+{
+ "episode": 19,
+ "slug": "cejour_19-tmac-35s",
+ "publish": "2026-12-09 12:30",
+ "date_tag": "CE JOUR-LÀ · 9 DÉC.",
+ "voice_total_s": 27.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "9 décembre 2004. Houston perd de 8 contre les Spurs. Il reste 35 secondes.",
+   "dur": 4.9,
+   "card": {
+    "fr": "76-68",
+    "en": "35 seconds left"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Le match est plié. Sauf pour Tracy McGrady.",
+   "dur": 2.9
+  },
+  {
+   "id": "l03",
+   "text": "Panier à 3.",
+   "dur": 1.6,
+   "card": {
+    "fr": "35 S",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Encore à 3. Avec la faute. Lancer réussi.",
+   "dur": 2.7
+  },
+  {
+   "id": "l05",
+   "text": "Encore à 3.",
+   "dur": 1.6
+  },
+  {
+   "id": "l06",
+   "text": "Et à 1,7 seconde de la fin… à 3. Houston gagne 81 à 80.",
+   "dur": 3.7,
+   "card": {
+    "fr": "81-80",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "13 points en 35 secondes. Les 13 derniers points de son équipe.",
+   "dur": 4.2,
+   "card": {
+    "fr": "13 PTS EN 35 S",
+    "en": "13 points in 35 seconds"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Le plus grand money time de l'histoire ? Commente.",
+   "dur": 3.3
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Tracy McGrady",
+  "Tim Duncan"
+ ],
+ "captions": {
+  "instagram_facebook": "T-Mac : 13 points en 35 secondes.\n13 points en 35 secondes. Les 13 derniers points de son équipe.\nLe plus grand money time de l'histoire ? Commente.\n#extrahoops #nba #basket #cejourla #tracymcgrady",
+  "tiktok": "T-Mac : 13 points en 35 secondes #nba #basket #cejourla #tracymcgrady",
+  "youtube_title": "Ce jour-là : T-Mac : 13 pts en 35 s",
+  "youtube_description": "T-Mac : 13 points en 35 secondes. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/13_points_in_35_seconds",
+  "https://blog.chron.com/ultimaterockets/2015/12/rockets-flashback-today-marks-11-years-since-tracy-mcgradys-13-points-in-35-seconds",
+  "https://www.nba.com/history/this-date-dec"
+ ]
+}

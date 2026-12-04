@@ -1,0 +1,83 @@
+{
+ "episode": 40,
+ "slug": "cejour_40-skiles-30",
+ "publish": "2026-12-30 12:30",
+ "date_tag": "CE JOUR-LÀ · 30 DÉC.",
+ "voice_total_s": 28.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "30 décembre 1990. Scott Skiles fait un truc que personne n'a refait.",
+   "dur": 4.5,
+   "card": {
+    "fr": "30 DÉCEMBRE 1990",
+    "en": "Scott Skiles"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Orlando contre Denver.",
+   "dur": 1.6
+  },
+  {
+   "id": "l03",
+   "text": "Passe décisive. 10. 20.",
+   "dur": 1.6
+  },
+  {
+   "id": "l04",
+   "text": "Dans les dernières secondes, une passe pour Jerry Reynolds…",
+   "dur": 3.9
+  },
+  {
+   "id": "l05",
+   "text": "30 passes décisives.",
+   "dur": 1.6,
+   "card": {
+    "fr": "30 PASSES",
+    "en": "30 assists"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Record NBA. L'ancien : 29, Kevin Porter.",
+   "dur": 2.7,
+   "card": {
+    "fr": "RECORD NBA",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Et Orlando ne l'avait même pas drafté. Récupéré à la draft d'expansion.",
+   "dur": 4.7
+  },
+  {
+   "id": "l08",
+   "text": "Plus de 35 ans après, record toujours debout. Qui peut le battre ? Commente.",
+   "dur": 5.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Scott Skiles"
+ ],
+ "captions": {
+  "instagram_facebook": "Scott Skiles : 30 passes décisives.\nEt Orlando ne l'avait même pas drafté. Récupéré à la draft d'expansion.\nPlus de 35 ans après, record toujours debout. Qui peut le battre ? Commente.\n#extrahoops #nba #basket #cejourla #orlandomagic",
+  "tiktok": "Scott Skiles : 30 passes décisives #nba #basket #cejourla #orlandomagic",
+  "youtube_title": "Ce jour-là : Skiles : 30 passes",
+  "youtube_description": "Scott Skiles : 30 passes décisives. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/magic/news/remembering-scott-skiles-30-assist-game-25-years-later",
+  "https://www.foxsports.com/stories/nba/one-done-twenty-five-years-ago-the-orlando-magics-scott-skiles-dished-30-assists"
+ ]
+}

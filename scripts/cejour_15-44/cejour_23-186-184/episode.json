@@ -1,0 +1,92 @@
+{
+ "episode": 23,
+ "slug": "cejour_23-186-184",
+ "publish": "2026-12-13 12:30",
+ "date_tag": "CE JOUR-LÀ · 13 DÉC.",
+ "voice_total_s": 31.2,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "13 décembre 1983. Le match le plus prolifique de l'histoire NBA.",
+   "dur": 4.3,
+   "card": {
+    "fr": "13 DÉCEMBRE 1983",
+    "en": "Highest-scoring game ever"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Detroit à Denver. Égalité à la fin du temps réglementaire.",
+   "dur": 3.9
+  },
+  {
+   "id": "l03",
+   "text": "Première prolongation. Deuxième. Troisième.",
+   "dur": 2.9,
+   "card": {
+    "fr": "3 PROLONGATIONS",
+    "en": "Triple overtime"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Score final : 186 à 184 pour Detroit.",
+   "dur": 2.5,
+   "card": {
+    "fr": "186-184",
+    "en": ""
+   }
+  },
+  {
+   "id": "l05",
+   "text": "370 points dans un seul match.",
+   "dur": 2.0,
+   "card": {
+    "fr": "370 PTS",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Kiki Vandeweghe 51. Alex English 47. Isiah Thomas 47. John Long 41.",
+   "dur": 4.5
+  },
+  {
+   "id": "l07",
+   "text": "Quatre joueurs à plus de 40 points, le même soir.",
+   "dur": 3.3,
+   "card": {
+    "fr": "4 × 40+",
+    "en": "Four 40-point scorers"
+   }
+  },
+  {
+   "id": "l08",
+   "text": "Denver met 184 points… et perd. Tu aurais tenu trois prolongations ? Commente.",
+   "dur": 5.2
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Kiki Vandeweghe",
+  "Alex English"
+ ],
+ "captions": {
+  "instagram_facebook": "186-184 : le match le plus fou.\nQuatre joueurs à plus de 40 points, le même soir.\nDenver met 184 points… et perd. Tu aurais tenu trois prolongations ? Commente.\n#extrahoops #nba #basket #cejourla #pistons",
+  "tiktok": "186-184 : le match le plus fou #nba #basket #cejourla #pistons",
+  "youtube_title": "Ce jour-là : Pistons 186, Nuggets 184",
+  "youtube_description": "186-184 : le match le plus fou. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/boxscores/198312130DEN.html",
+  "https://www.nba.com/news/week-history-denver-nuggets-detroit-pistons-highest-scoring-game"
+ ]
+}

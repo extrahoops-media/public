@@ -1,0 +1,92 @@
+{
+ "episode": 16,
+ "slug": "cejour_16-jamison-kobe",
+ "publish": "2026-12-06 12:30",
+ "date_tag": "CE JOUR-LÀ · 6 DÉC.",
+ "voice_total_s": 32.8,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "6 décembre 2000. Deux joueurs, 51 points chacun. Le même soir.",
+   "dur": 4.1,
+   "card": {
+    "fr": "51 VS 51",
+    "en": "Same night, same score"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "D'un côté, Kobe Bryant. Premier match à 50 de sa carrière.",
+   "dur": 3.9,
+   "card": {
+    "fr": "KOBE 51",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "51 points, 13 sur 13 aux lancers.",
+   "dur": 2.2
+  },
+  {
+   "id": "l04",
+   "text": "En face, Antawn Jamison, Golden State. 51 points, 21 sur 29, 13 rebonds.",
+   "dur": 4.8,
+   "card": {
+    "fr": "JAMISON 51",
+    "en": ""
+   }
+  },
+  {
+   "id": "l05",
+   "text": "Prolongation. Warriors 125, Lakers 122. Jamison gagne le duel.",
+   "dur": 4.1,
+   "card": {
+    "fr": "125-122",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Et deux jours plus tôt, à Seattle… il avait déjà mis 51.",
+   "dur": 3.7,
+   "card": {
+    "fr": "51 + 51",
+    "en": "Back-to-back 51s"
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Kobe finira avec 25 matchs à 50 points. Le premier, il l'a perdu.",
+   "dur": 4.3
+  },
+  {
+   "id": "l08",
+   "text": "Tu connaissais Jamison ? Dis-le en commentaire.",
+   "dur": 3.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Antawn Jamison",
+  "Kobe Bryant"
+ ],
+ "captions": {
+  "instagram_facebook": "Kobe 51, Jamison 51 : le duel.\nKobe finira avec 25 matchs à 50 points. Le premier, il l'a perdu.\nTu connaissais Jamison ? Dis-le en commentaire.\n#extrahoops #nba #basket #cejourla #kobebryant",
+  "tiktok": "Kobe 51, Jamison 51 : le duel #nba #basket #cejourla #kobebryant",
+  "youtube_title": "Ce jour-là : Kobe 51, Jamison 51",
+  "youtube_description": "Kobe 51, Jamison 51 : le duel. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/week-history-kobe-bryant-antawn-jamison-51-point-games-2000",
+  "https://www.cbsnews.com/news/jamison-kobe-each-pour-in-51"
+ ]
+}

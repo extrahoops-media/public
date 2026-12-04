@@ -1,0 +1,96 @@
+{
+ "episode": 33,
+ "slug": "cejour_33-mj-57",
+ "publish": "2026-12-23 12:30",
+ "date_tag": "CE JOUR-LÀ · 23 DÉC.",
+ "voice_total_s": 26.3,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "23 décembre 1992. Michael Jordan reçoit Washington.",
+   "dur": 3.4,
+   "card": {
+    "fr": "23 DÉCEMBRE 1992",
+    "en": "Michael Jordan"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "22 sur 37 au tir.",
+   "dur": 1.6
+  },
+  {
+   "id": "l03",
+   "text": "6 sur 8 à trois points.",
+   "dur": 1.6,
+   "card": {
+    "fr": "6/8 À 3 PTS",
+    "en": ""
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Et 10 passes décisives.",
+   "dur": 1.6
+  },
+  {
+   "id": "l05",
+   "text": "Total : 57 points.",
+   "dur": 1.6,
+   "card": {
+    "fr": "57",
+    "en": ""
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Chicago marque 107 points. Jordan en a mis 57.",
+   "dur": 3.1,
+   "card": {
+    "fr": "57 / 107",
+    "en": "57 of 107"
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Plus de la moitié des points de son équipe.",
+   "dur": 2.9
+  },
+  {
+   "id": "l08",
+   "text": "Score final : Chicago 107, Washington 98. En 42 minutes de jeu pour lui.",
+   "dur": 4.8,
+   "card": {
+    "fr": "107-98",
+    "en": ""
+   }
+  },
+  {
+   "id": "l09",
+   "text": "Le plus grand match de MJ selon toi ? Commente.",
+   "dur": 3.1
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Michael Jordan"
+ ],
+ "captions": {
+  "instagram_facebook": "Jordan : 57 des 107 points.\nScore final : Chicago 107, Washington 98. En 42 minutes de jeu pour lui.\nLe plus grand match de MJ selon toi ? Commente.\n#extrahoops #nba #basket #cejourla #michaeljordan",
+  "tiktok": "Jordan : 57 des 107 points #nba #basket #cejourla #michaeljordan",
+  "youtube_title": "Ce jour-là : Jordan : 57 contre Washington",
+  "youtube_description": "Jordan : 57 des 107 points. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/boxscores/199212230CHI.html",
+  "https://www.landofbasketball.com/box_scores/1992/1223WASCHI.htm"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "episode": 22,
+ "slug": "cejour_22-lakers-33",
+ "publish": "2026-12-12 12:30",
+ "date_tag": "CE JOUR-LÀ · 12 DÉC.",
+ "voice_total_s": 34.7,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "12 décembre 1971. Les Lakers gagnent leur 21e match d'affilée.",
+   "dur": 4.1,
+   "card": {
+    "fr": "21",
+    "en": "21 straight"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Record NBA battu. L'ancien : 20, les Bucks.",
+   "dur": 2.9
+  },
+  {
+   "id": "l03",
+   "text": "Mais ils ne s'arrêtent pas. 25. 30. 33.",
+   "dur": 2.6,
+   "card": {
+    "fr": "33 VICTOIRES",
+    "en": "33 straight wins"
+   }
+  },
+  {
+   "id": "l04",
+   "text": "Wilt Chamberlain, Jerry West. Deux mois sans perdre.",
+   "dur": 3.5
+  },
+  {
+   "id": "l05",
+   "text": "La série s'arrête le 9 janvier 1972, contre Milwaukee. 39 points de Kareem.",
+   "dur": 5.0
+  },
+  {
+   "id": "l06",
+   "text": "Fin de saison : 69 victoires, 13 défaites. Et le titre.",
+   "dur": 3.7,
+   "card": {
+    "fr": "69-13",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Le plus fou ? Elgin Baylor avait pris sa retraite la veille du début de la série.",
+   "dur": 5.4
+  },
+  {
+   "id": "l08",
+   "text": "33 de suite, record toujours debout. Quelqu'un peut le battre ? Commente.",
+   "dur": 4.9
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Jerry West",
+  "Wilt Chamberlain"
+ ],
+ "captions": {
+  "instagram_facebook": "Lakers 1971 : 33 victoires de suite.\nLe plus fou ? Elgin Baylor avait pris sa retraite la veille du début de la série.\n33 de suite, record toujours debout. Quelqu'un peut le battre ? Commente.\n#extrahoops #nba #basket #cejourla #lakers",
+  "tiktok": "Lakers 1971 : 33 victoires de suite #nba #basket #cejourla #lakers",
+  "youtube_title": "Ce jour-là : Lakers : 33 victoires de suite",
+  "youtube_description": "Lakers 1971 : 33 victoires de suite. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/history/top-moments/1972-lakers-win-streak",
+  "https://www.si.com/nba/2021/11/05/lakers-50th-anniversary-33-game-winning-streak-jerry-west-wilt-chamberlain"
+ ]
+}

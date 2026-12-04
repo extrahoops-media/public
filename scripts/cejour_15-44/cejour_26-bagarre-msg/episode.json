@@ -1,0 +1,89 @@
+{
+ "episode": 26,
+ "slug": "cejour_26-bagarre-msg",
+ "publish": "2026-12-16 12:30",
+ "date_tag": "CE JOUR-LÀ · 16 DÉC.",
+ "voice_total_s": 32.1,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "16 décembre 2006. Madison Square Garden. Le match est plié.",
+   "dur": 3.9,
+   "card": {
+    "fr": "16 DÉCEMBRE 2006",
+    "en": "Knicks vs Nuggets"
+   }
+  },
+  {
+   "id": "l02",
+   "text": "Denver mène de 19. Il reste 1 minute 15.",
+   "dur": 2.7,
+   "card": {
+    "fr": "119-100",
+    "en": ""
+   }
+  },
+  {
+   "id": "l03",
+   "text": "Mardy Collins plaque J.R. Smith par le cou.",
+   "dur": 2.9
+  },
+  {
+   "id": "l04",
+   "text": "Bagarre générale. Carmelo Anthony frappe Collins au visage.",
+   "dur": 3.9
+  },
+  {
+   "id": "l05",
+   "text": "Bilan : 7 joueurs suspendus. 47 matchs au total.",
+   "dur": 3.2,
+   "card": {
+    "fr": "47 MATCHS",
+    "en": "47 games of suspensions"
+   }
+  },
+  {
+   "id": "l06",
+   "text": "Melo en prend 15. Chaque équipe paie 500 000 dollars d'amende.",
+   "dur": 4.1,
+   "card": {
+    "fr": "500 000 $",
+    "en": ""
+   }
+  },
+  {
+   "id": "l07",
+   "text": "Le pire ? Melo était le meilleur marqueur de la NBA.",
+   "dur": 3.5
+  },
+  {
+   "id": "l08",
+   "text": "Et ça va coûter très cher à Denver. La suite le 19. Pire bagarre NBA ? Commente.",
+   "dur": 5.3
+  },
+  {
+   "id": "outro",
+   "text": "Une histoire par jour. Abonne-toi.",
+   "dur": 2.6,
+   "card": {
+    "fr": "UNE HISTOIRE PAR JOUR",
+    "en": "@extrahoops"
+   }
+  }
+ ],
+ "assets_needed": [
+  "Carmelo Anthony",
+  "J.R. Smith",
+  "Nate Robinson"
+ ],
+ "captions": {
+  "instagram_facebook": "La bagarre Knicks-Nuggets.\nLe pire ? Melo était le meilleur marqueur de la NBA.\nEt ça va coûter très cher à Denver. La suite le 19. Pire bagarre NBA ? Commente.\n#extrahoops #nba #basket #cejourla #knicks",
+  "tiktok": "La bagarre Knicks-Nuggets #nba #basket #cejourla #knicks",
+  "youtube_title": "Ce jour-là : Bagarre Knicks-Nuggets",
+  "youtube_description": "La bagarre Knicks-Nuggets. Une histoire NBA par jour. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.espn.in/nba/news/story?id=2701228",
+  "https://en.wikipedia.org/wiki/Knicks%E2%80%93Nuggets_brawl"
+ ]
+}
