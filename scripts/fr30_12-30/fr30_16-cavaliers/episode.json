@@ -1,0 +1,218 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 16,
+ "slug": "fr30_16-cavaliers",
+ "publish": "2026-12-11 21:00",
+ "header": "LES 30 FRANCHISES · 16/30",
+ "team": "Cleveland Cavaliers",
+ "voice_total_s": 47.1,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Mené 3 à 1 en finale. Personne n'était jamais revenu.",
+   "dur": 3.9,
+   "card": {
+    "type": "title",
+    "title": "CLEVELAND CAVALIERS"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Cavs ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "CLEVELAND CAVALIERS :"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Mark Price.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "MARK PRICE",
+    "years": "1986 – 1995"
+   },
+   "visual": "Mark Price (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Quatre fois All-Star.",
+   "dur": 1.8,
+   "card": {
+    "type": "stat",
+    "kicker": "4 FOIS",
+    "title": "ALL-STAR",
+    "tag": "",
+    "en": "4x All-Star"
+   },
+   "visual": "Mark Price"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et deux fois vainqueur du concours à 3 points.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "1993 · 1994",
+    "title": "CONCOURS À 3 PTS",
+    "tag": "2 victoires",
+    "en": "2x Three-Point Contest winner"
+   },
+   "visual": "Mark Price"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Kyrie Irving.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "KYRIE IRVING",
+    "years": "2011 – 2017"
+   },
+   "visual": "Kyrie Irving (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Rookie de l'année en 2012.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2012",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "2012 Rookie of the Year"
+   },
+   "visual": "Kyrie Irving"
+  },
+  {
+   "id": "c2f2",
+   "text": "Et en 2016, le shoot à 3 points du match 7 de la finale.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2016",
+    "title": "LE SHOOT",
+    "tag": "match 7",
+    "en": "The Game 7 three"
+   },
+   "visual": "Kyrie Irving"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : LeBron James.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "LEBRON JAMES",
+    "years": "2003 – 2010, 2014 – 2018"
+   },
+   "visual": "LeBron James (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Deux MVP avec Cleveland.",
+   "dur": 2.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2009 · 2010",
+    "title": "MVP",
+    "tag": "2 fois",
+    "en": "2x MVP in Cleveland"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "n1f2",
+   "text": "En 2016, mené 3 à 1 en finale contre Golden State. Il remonte.",
+   "dur": 4.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2016",
+    "title": "3-1",
+    "tag": "remontée en finale",
+    "en": "First to come back from 3-1 in the Finals"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "n1f3",
+   "text": "Le premier titre de l'histoire des Cavs.",
+   "dur": 3.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2016",
+    "title": "LE 1ER TITRE",
+    "tag": "du club",
+    "en": "First title in franchise history"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "LeBron James"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "LeBron James",
+   "Mark Price",
+   "Kyrie Irving"
+  ],
+  "action_photos": [
+   "Mark Price",
+   "Kyrie Irving",
+   "LeBron James"
+  ],
+  "team_logo": "Cleveland Cavaliers"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Cavs ?\nMark Price, Kyrie Irving… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #cavs",
+  "tiktok": "Le n°1 de l'histoire des Cavs ? #nba #basket #les30franchises #cavs",
+  "youtube_title": "Le plus grand joueur de l'histoire des Cavs ?",
+  "youtube_description": "Les 30 franchises, épisode 16/30 : Cleveland Cavaliers. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/playoffs/2016-nba-finals-cavaliers-vs-warriors.html",
+  "https://www.basketball-reference.com/players/p/pricema01.html"
+ ]
+}

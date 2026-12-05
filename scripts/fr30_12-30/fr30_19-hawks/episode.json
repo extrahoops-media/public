@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 19,
+ "slug": "fr30_19-hawks",
+ "publish": "2026-12-14 21:00",
+ "header": "LES 30 FRANCHISES · 19/30",
+ "team": "Atlanta Hawks",
+ "voice_total_s": 50.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Le seul titre de l'histoire du club. C'était lui.",
+   "dur": 3.6,
+   "card": {
+    "type": "title",
+    "title": "ATLANTA HAWKS"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Hawks ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "ATLANTA HAWKS :"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Dikembe Mutombo.",
+   "dur": 2.7,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "DIKEMBE MUTOMBO",
+    "years": "1996 – 2001"
+   },
+   "visual": "Dikembe Mutombo (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Deux fois défenseur de l'année à Atlanta.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1997 · 1998",
+    "title": "DÉFENSEUR DE L'ANNÉE",
+    "tag": "à Atlanta",
+    "en": "2x DPOY in Atlanta"
+   },
+   "visual": "Dikembe Mutombo"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et le doigt qui dit non.",
+   "dur": 2.0,
+   "card": {
+    "type": "stat",
+    "kicker": "NON NON NON",
+    "title": "LE DOIGT",
+    "tag": "",
+    "en": "The finger wag"
+   },
+   "visual": "Dikembe Mutombo"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Dominique Wilkins.",
+   "dur": 2.9,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "DOMINIQUE WILKINS",
+    "years": "1982 – 1994"
+   },
+   "visual": "Dominique Wilkins (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Meilleur marqueur de la ligue en 1986.",
+   "dur": 2.9,
+   "card": {
+    "type": "stat",
+    "kicker": "1986",
+    "title": "MEILLEUR MARQUEUR",
+    "tag": "de la ligue",
+    "en": "1986 scoring title"
+   },
+   "visual": "Dominique Wilkins"
+  },
+  {
+   "id": "c2f2",
+   "text": "Deux concours de dunks gagnés.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "1985 · 1990",
+    "title": "CONCOURS DE DUNKS",
+    "tag": "2 victoires",
+    "en": "2x Dunk Contest champion"
+   },
+   "visual": "Dominique Wilkins"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Bob Pettit.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "BOB PETTIT",
+    "years": "1954 – 1965"
+   },
+   "visual": "Bob Pettit (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Le tout premier MVP de l'histoire de la NBA, en 1956.",
+   "dur": 3.9,
+   "card": {
+    "type": "stat",
+    "kicker": "1956",
+    "title": "1ER MVP",
+    "tag": "de l'histoire",
+    "en": "First MVP in NBA history"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "n1f2",
+   "text": "Et encore MVP en 1959.",
+   "dur": 1.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1959",
+    "title": "MVP",
+    "tag": "encore",
+    "en": "2x MVP"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "n1f3",
+   "text": "En 1958, il met 50 points au match 6 de la finale. Titre.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1958",
+    "title": "CHAMPION",
+    "tag": "50 pts au match 6",
+    "en": "50 in the title-clinching game"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "cta",
+   "text": "Bob Pettit nous a quittés en septembre, à 93 ans. D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 6.9,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Bob Pettit"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Bob Pettit"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Bob Pettit",
+   "Dikembe Mutombo",
+   "Dominique Wilkins"
+  ],
+  "action_photos": [
+   "Dikembe Mutombo",
+   "Dominique Wilkins",
+   "Bob Pettit"
+  ],
+  "team_logo": "Atlanta Hawks"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Hawks ?\nDikembe Mutombo, Dominique Wilkins… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #atlantahawks",
+  "tiktok": "Le n°1 de l'histoire des Hawks ? #nba #basket #les30franchises #atlantahawks",
+  "youtube_title": "Le plus grand joueur de l'histoire des Hawks ?",
+  "youtube_description": "Les 30 franchises, épisode 19/30 : Atlanta Hawks. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/history-top-moments-bob-pettit-hawks-1958",
+  "https://www.nba.com/news/kia-defensive-player-of-the-year-atlanta-hawks",
+  "https://www.nbcsports.com/nba/news/bob-pettit-imposing-hawks-great-and-first-nba-mvp-dies-at-93",
+  "https://www.nba.com/hawks/dominique-wilkins-bio"
+ ]
+}

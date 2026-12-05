@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 29,
+ "slug": "fr30_29-wizards",
+ "publish": "2026-12-24 21:00",
+ "header": "LES 30 FRANCHISES · 29/30",
+ "team": "Washington Wizards",
+ "voice_total_s": 45.4,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Rookie de l'année et MVP. La même saison.",
+   "dur": 3.1,
+   "card": {
+    "type": "title",
+    "title": "WASHINGTON WIZARDS"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Wizards ? Trois candidats.",
+   "dur": 4.7,
+   "card": {
+    "type": "title",
+    "title": "WASHINGTON WIZARDS :"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : John Wall.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "JOHN WALL",
+    "years": "2010 – 2020"
+   },
+   "visual": "John Wall (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Premier choix de la draft 2010.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2010",
+    "title": "1ER CHOIX",
+    "tag": "de la draft",
+    "en": "No. 1 pick"
+   },
+   "visual": "John Wall"
+  },
+  {
+   "id": "c1f2",
+   "text": "Meilleur passeur et intercepteur de l'histoire du club.",
+   "dur": 4.0,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "PASSES · INTERS",
+    "tag": "du club",
+    "en": "Franchise leader in assists and steals"
+   },
+   "visual": "John Wall"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Elvin Hayes.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "ELVIN HAYES",
+    "years": "1972 – 1981"
+   },
+   "visual": "Elvin Hayes (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Champion en 1978.",
+   "dur": 1.5,
+   "card": {
+    "type": "stat",
+    "kicker": "1978",
+    "title": "CHAMPION",
+    "tag": "",
+    "en": "1978 champion"
+   },
+   "visual": "Elvin Hayes"
+  },
+  {
+   "id": "c2f2",
+   "text": "Trois finales avec Washington.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "3",
+    "title": "FINALES",
+    "tag": "en 1975, 1978, 1979",
+    "en": "3 Finals"
+   },
+   "visual": "Elvin Hayes"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Wes Unseld.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "WES UNSELD",
+    "years": "1968 – 1981"
+   },
+   "visual": "Wes Unseld (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 1969, il est rookie de l'année et MVP. La même saison.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1969",
+    "title": "ROOKIE + MVP",
+    "tag": "la même saison",
+    "en": "Rookie of the Year and MVP in the same season"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "n1f2",
+   "text": "Seul Wilt Chamberlain avait fait ça avant lui.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2",
+    "title": "SEULEMENT",
+    "tag": "avec Wilt",
+    "en": "Only Wilt did it before"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et en 1978, MVP des finales.",
+   "dur": 2.2,
+   "card": {
+    "type": "stat",
+    "kicker": "1978",
+    "title": "MVP DES FINALES",
+    "tag": "",
+    "en": "1978 Finals MVP"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Wes Unseld"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Wes Unseld"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Wes Unseld",
+   "John Wall",
+   "Elvin Hayes"
+  ],
+  "action_photos": [
+   "John Wall",
+   "Elvin Hayes",
+   "Wes Unseld"
+  ],
+  "team_logo": "Washington Wizards"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Wizards ?\nJohn Wall, Elvin Hayes… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #wizards",
+  "tiktok": "Le n°1 de l'histoire des Wizards ? #nba #basket #les30franchises #wizards",
+  "youtube_title": "Le plus grand joueur de l'histoire des Wizards ?",
+  "youtube_description": "Les 30 franchises, épisode 29/30 : Washington Wizards. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/legendary-moments-wes-unseld-mvp-rookie-year-1969",
+  "https://www.nba.com/history/legends/profiles/wes-unseld",
+  "https://www.nba.com/history/legends/profiles/elvin-hayes",
+  "https://www.nba.com/news/top-5-all-time-washington-wizards-steals-leaders"
+ ]
+}

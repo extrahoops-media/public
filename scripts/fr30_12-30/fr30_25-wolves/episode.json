@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 25,
+ "slug": "fr30_25-wolves",
+ "publish": "2026-12-20 21:00",
+ "header": "LES 30 FRANCHISES · 25/30",
+ "team": "Minnesota Timberwolves",
+ "voice_total_s": 48.6,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Drafté directement du lycée. MVP 9 ans plus tard.",
+   "dur": 3.6,
+   "card": {
+    "type": "title",
+    "title": "MINNESOTA TIMBERWOLVES"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Wolves ? Trois candidats.",
+   "dur": 4.6,
+   "card": {
+    "type": "title",
+    "title": "MINNESOTA TIMBERWOLVES :"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Karl-Anthony Towns.",
+   "dur": 2.9,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "KARL-ANTHONY TOWNS",
+    "years": "2015 – 2024"
+   },
+   "visual": "Karl-Anthony Towns (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Rookie de l'année à l'unanimité en 2016.",
+   "dur": 3.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2016",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "à l'unanimité",
+    "en": "Unanimous Rookie of the Year"
+   },
+   "visual": "Karl-Anthony Towns"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et un pivot qui gagne le concours à 3 points.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2022",
+    "title": "CONCOURS À 3 PTS",
+    "tag": "un pivot",
+    "en": "A center winning the 3-point contest"
+   },
+   "visual": "Karl-Anthony Towns"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Anthony Edwards.",
+   "dur": 2.8,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "ANTHONY EDWARDS",
+    "years": "2020 – ..."
+   },
+   "visual": "Anthony Edwards (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Premier choix de la draft 2020.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2020",
+    "title": "1ER CHOIX",
+    "tag": "de la draft",
+    "en": "No. 1 pick"
+   },
+   "visual": "Anthony Edwards"
+  },
+  {
+   "id": "c2f2",
+   "text": "Deux finales de conférence de suite.",
+   "dur": 2.8,
+   "card": {
+    "type": "stat",
+    "kicker": "2024 · 2025",
+    "title": "2 FINALES DE CONF.",
+    "tag": "de suite",
+    "en": "Back-to-back conference finals"
+   },
+   "visual": "Anthony Edwards"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Kevin Garnett.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "KEVIN GARNETT",
+    "years": "1995 – 2007, 2015 – 2016"
+   },
+   "visual": "Kevin Garnett (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 1995, il passe directement du lycée à la NBA.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "1995",
+    "title": "DU LYCÉE",
+    "tag": "à la NBA",
+    "en": "Straight out of high school"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "n1f2",
+   "text": "En 2004, il est MVP.",
+   "dur": 1.7,
+   "card": {
+    "type": "stat",
+    "kicker": "2004",
+    "title": "MVP",
+    "tag": "",
+    "en": "2004 MVP"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et il emmène Minnesota en finale de conférence pour la première fois.",
+   "dur": 4.9,
+   "card": {
+    "type": "stat",
+    "kicker": "2004",
+    "title": "FINALE DE CONF.",
+    "tag": "la 1re du club",
+    "en": "First conference finals"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Kevin Garnett"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Kevin Garnett"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Kevin Garnett",
+   "Karl-Anthony Towns",
+   "Anthony Edwards"
+  ],
+  "action_photos": [
+   "Karl-Anthony Towns",
+   "Anthony Edwards",
+   "Kevin Garnett"
+  ],
+  "team_logo": "Minnesota Timberwolves"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Wolves ?\nKarl-Anthony Towns, Anthony Edwards… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #timberwolves",
+  "tiktok": "Le n°1 de l'histoire des Wolves ? #nba #basket #les30franchises #timberwolves",
+  "youtube_title": "Le plus grand joueur de l'histoire des Wolves ?",
+  "youtube_description": "Les 30 franchises, épisode 25/30 : Minnesota Timberwolves. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/players/g/garneke01.html",
+  "https://pr.nba.com/karl-anthony-towns-2015-16-kia-nba-rookie-year-award",
+  "https://www.nba.com/timberwolves/celebrating-25th-anniversary-1995-nba-draft"
+ ]
+}

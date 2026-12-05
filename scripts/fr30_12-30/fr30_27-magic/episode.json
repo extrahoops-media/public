@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 27,
+ "slug": "fr30_27-magic",
+ "publish": "2026-12-22 21:00",
+ "header": "LES 30 FRANCHISES · 27/30",
+ "team": "Orlando Magic",
+ "voice_total_s": 45.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Trois fois défenseur de l'année. De suite.",
+   "dur": 3.1,
+   "card": {
+    "type": "title",
+    "title": "ORLANDO MAGIC"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire du Magic ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "ORLANDO MAGIC :"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Shaquille O'Neal.",
+   "dur": 2.8,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "SHAQUILLE O'NEAL",
+    "years": "1992 – 1996"
+   },
+   "visual": "Shaquille O'Neal (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Rookie de l'année en 1993.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1993",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "1993 Rookie of the Year"
+   },
+   "visual": "Shaquille O'Neal"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et la finale en 1995, à 23 ans.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "1995",
+    "title": "LA FINALE",
+    "tag": "à 23 ans",
+    "en": "1995 Finals at 23"
+   },
+   "visual": "Shaquille O'Neal"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Tracy McGrady.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "TRACY MCGRADY",
+    "years": "2000 – 2004"
+   },
+   "visual": "Tracy McGrady (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Deux titres de meilleur marqueur de la ligue.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2003 · 2004",
+    "title": "MEILLEUR MARQUEUR",
+    "tag": "2 fois",
+    "en": "2 scoring titles"
+   },
+   "visual": "Tracy McGrady"
+  },
+  {
+   "id": "c2f2",
+   "text": "32,1 points de moyenne en 2003.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2003",
+    "title": "32,1 PTS",
+    "tag": "de moyenne",
+    "en": "32.1 PPG"
+   },
+   "visual": "Tracy McGrady"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Dwight Howard.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "DWIGHT HOWARD",
+    "years": "2004 – 2012"
+   },
+   "visual": "Dwight Howard (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Trois fois défenseur de l'année. De suite.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2009 · 2010 · 2011",
+    "title": "DÉFENSEUR DE L'ANNÉE",
+    "tag": "3 fois de suite",
+    "en": "3 straight DPOY"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "n1f2",
+   "text": "La finale en 2009.",
+   "dur": 1.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2009",
+    "title": "LA FINALE",
+    "tag": "",
+    "en": "2009 Finals"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "n1f3",
+   "text": "Meilleur marqueur, rebondeur et contreur de l'histoire du Magic.",
+   "dur": 4.6,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "POINTS · REBONDS · CONTRES",
+    "tag": "du club",
+    "en": "Franchise leader in points, rebounds, blocks"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Dwight Howard"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Dwight Howard"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Dwight Howard",
+   "Shaquille O'Neal",
+   "Tracy McGrady"
+  ],
+  "action_photos": [
+   "Shaquille O'Neal",
+   "Tracy McGrady",
+   "Dwight Howard"
+  ],
+  "team_logo": "Orlando Magic"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire du Magic ?\nShaquille O'Neal, Tracy McGrady… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #orlandomagic",
+  "tiktok": "Le n°1 de l'histoire du Magic ? #nba #basket #les30franchises #orlandomagic",
+  "youtube_title": "Le plus grand joueur de l'histoire du Magic ?",
+  "youtube_description": "Les 30 franchises, épisode 27/30 : Orlando Magic. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/magic/news/dwight-howard-to-be-inducted-into-orlando-magic-hall-of-fame-20250306",
+  "https://www.nba.com/news/orlando-magic-single-season-points-per-game-leaders",
+  "https://www.landofbasketball.com/nba_players_rankings/magic/dwight_howard.htm"
+ ]
+}

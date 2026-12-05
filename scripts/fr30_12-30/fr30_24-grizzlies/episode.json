@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 24,
+ "slug": "fr30_24-grizzlies",
+ "publish": "2026-12-19 21:00",
+ "header": "LES 30 FRANCHISES · 24/30",
+ "team": "Memphis Grizzlies",
+ "voice_total_s": 50.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Défenseur de l'année. Une première pour le club.",
+   "dur": 3.6,
+   "card": {
+    "type": "title",
+    "title": "MEMPHIS GRIZZLIES"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Grizzlies ? Trois candidats.",
+   "dur": 4.8,
+   "card": {
+    "type": "title",
+    "title": "MEMPHIS GRIZZLIES :"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Ja Morant.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "JA MORANT",
+    "years": "2019 – 2026"
+   },
+   "visual": "Ja Morant (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Rookie de l'année en 2020.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2020",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "2020 Rookie of the Year"
+   },
+   "visual": "Ja Morant"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et joueur ayant le plus progressé en 2022.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2022",
+    "title": "MEILLEURE PROGRESSION",
+    "tag": "",
+    "en": "2022 Most Improved Player"
+   },
+   "visual": "Ja Morant"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Mike Conley.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "MIKE CONLEY",
+    "years": "2007 – 2019"
+   },
+   "visual": "Mike Conley (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Douze saisons à Memphis.",
+   "dur": 2.0,
+   "card": {
+    "type": "stat",
+    "kicker": "12 SAISONS",
+    "title": "À MEMPHIS",
+    "tag": "",
+    "en": "12 seasons in Memphis"
+   },
+   "visual": "Mike Conley"
+  },
+  {
+   "id": "c2f2",
+   "text": "Meilleur marqueur et meilleur passeur de l'histoire du club.",
+   "dur": 4.3,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise leader in points and assists"
+   },
+   "visual": "Mike Conley"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Marc Gasol.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "MARC GASOL",
+    "years": "2008 – 2019"
+   },
+   "visual": "Marc Gasol (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 2008, ses droits arrivent dans l'échange de son frère Pau.",
+   "dur": 4.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2008",
+    "title": "L'ÉCHANGE",
+    "tag": "contre son frère Pau",
+    "en": "Acquired in the Pau Gasol trade"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "n1f2",
+   "text": "En 2013, défenseur de l'année. Une première pour le club.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2013",
+    "title": "DÉFENSEUR DE L'ANNÉE",
+    "tag": "",
+    "en": "2013 Defensive Player of the Year"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "n1f3",
+   "text": "La même année, la première finale de conférence des Grizzlies.",
+   "dur": 4.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2013",
+    "title": "FINALE DE CONF.",
+    "tag": "",
+    "en": "First conference finals"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Marc Gasol"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Marc Gasol"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Marc Gasol",
+   "Ja Morant",
+   "Mike Conley"
+  ],
+  "action_photos": [
+   "Ja Morant",
+   "Mike Conley",
+   "Marc Gasol"
+  ],
+  "team_logo": "Memphis Grizzlies"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Grizzlies ?\nJa Morant, Mike Conley… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #grizzlies",
+  "tiktok": "Le n°1 de l'histoire des Grizzlies ? #nba #basket #les30franchises #grizzlies",
+  "youtube_title": "Le plus grand joueur de l'histoire des Grizzlies ?",
+  "youtube_description": "Les 30 franchises, épisode 24/30 : Memphis Grizzlies. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://pr.nba.com/marc-gasol-2012-13-kia-nba-defensive-player-of-the-year-award",
+  "https://www.nba.com/news/memphis-grizzlies-all-time-assist-leaders",
+  "https://www.landofbasketball.com/all_time_leaders/grizzlies/points_total_career_rs.htm",
+  "https://www.nba.com/news/blazers-grizzlies-ja-morant-trade"
+ ]
+}

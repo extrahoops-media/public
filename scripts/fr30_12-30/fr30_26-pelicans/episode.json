@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 26,
+ "slug": "fr30_26-pelicans",
+ "publish": "2026-12-21 21:00",
+ "header": "LES 30 FRANCHISES · 26/30",
+ "team": "New Orleans Pelicans",
+ "voice_total_s": 45.4,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "59 points et 20 rebonds. Dans le même match.",
+   "dur": 3.3,
+   "card": {
+    "type": "title",
+    "title": "NEW ORLEANS PELICANS"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Pelicans ? Trois candidats.",
+   "dur": 4.8,
+   "card": {
+    "type": "title",
+    "title": "NEW ORLEANS PELICANS :"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Chris Paul.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "CHRIS PAUL",
+    "years": "2005 – 2011"
+   },
+   "visual": "Chris Paul (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Rookie de l'année en 2006.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2006",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "2006 Rookie of the Year"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "c1f2",
+   "text": "Deuxième au vote du MVP en 2008.",
+   "dur": 2.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2008",
+    "title": "2E AU VOTE MVP",
+    "tag": "",
+    "en": "2008 MVP runner-up"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Zion Williamson.",
+   "dur": 2.8,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "ZION WILLIAMSON",
+    "years": "2019 – ..."
+   },
+   "visual": "Zion Williamson (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Premier choix de la draft 2019.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2019",
+    "title": "1ER CHOIX",
+    "tag": "de la draft",
+    "en": "No. 1 pick"
+   },
+   "visual": "Zion Williamson"
+  },
+  {
+   "id": "c2f2",
+   "text": "All-Star dès sa deuxième saison.",
+   "dur": 2.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2021",
+    "title": "ALL-STAR",
+    "tag": "à 20 ans",
+    "en": "All-Star in his second season"
+   },
+   "visual": "Zion Williamson"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Anthony Davis.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "ANTHONY DAVIS",
+    "years": "2012 – 2019"
+   },
+   "visual": "Anthony Davis (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Premier choix de la draft 2012.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "2012",
+    "title": "1ER CHOIX",
+    "tag": "de la draft",
+    "en": "No. 1 pick"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "n1f2",
+   "text": "En 2016, 59 points et 20 rebonds dans le même match.",
+   "dur": 3.8,
+   "card": {
+    "type": "stat",
+    "kicker": "2016",
+    "title": "59 PTS · 20 REB",
+    "tag": "",
+    "en": "59 points, 20 rebounds"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et le meilleur marqueur de l'histoire du club.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise all-time leading scorer"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Anthony Davis"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Anthony Davis"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Anthony Davis",
+   "Chris Paul",
+   "Zion Williamson"
+  ],
+  "action_photos": [
+   "Chris Paul",
+   "Zion Williamson",
+   "Anthony Davis"
+  ],
+  "team_logo": "New Orleans Pelicans"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Pelicans ?\nChris Paul, Zion Williamson… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #pelicans",
+  "tiktok": "Le n°1 de l'histoire des Pelicans ? #nba #basket #les30franchises #pelicans",
+  "youtube_title": "Le plus grand joueur de l'histoire des Pelicans ?",
+  "youtube_description": "Les 30 franchises, épisode 26/30 : New Orleans Pelicans. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/top-5-all-time-new-orleans-pelicans-scoring-leaders",
+  "https://www.espn.com/nba/recap/_/gameId/400828710",
+  "https://www.nba.com/pelicans/news/zion-williamson-selected-2021-nba-all-star-game"
+ ]
+}

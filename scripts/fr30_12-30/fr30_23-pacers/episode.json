@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 23,
+ "slug": "fr30_23-pacers",
+ "publish": "2026-12-18 21:00",
+ "header": "LES 30 FRANCHISES · 23/30",
+ "team": "Indiana Pacers",
+ "voice_total_s": 45.2,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "18 saisons. Un seul maillot.",
+   "dur": 2.2,
+   "card": {
+    "type": "title",
+    "title": "INDIANA PACERS"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Pacers ? Trois candidats.",
+   "dur": 4.6,
+   "card": {
+    "type": "title",
+    "title": "INDIANA PACERS :"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Mel Daniels.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "MEL DANIELS",
+    "years": "1968 – 1974 (ABA)"
+   },
+   "visual": "Mel Daniels (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Deux fois MVP en ABA.",
+   "dur": 1.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1969 · 1971",
+    "title": "MVP ABA",
+    "tag": "2 fois",
+    "en": "2x ABA MVP"
+   },
+   "visual": "Mel Daniels"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et trois titres avec les Pacers.",
+   "dur": 2.5,
+   "card": {
+    "type": "stat",
+    "kicker": "1970 · 1972 · 1973",
+    "title": "3 TITRES ABA",
+    "tag": "",
+    "en": "3 ABA titles"
+   },
+   "visual": "Mel Daniels"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Tyrese Haliburton.",
+   "dur": 2.9,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "TYRESE HALIBURTON",
+    "years": "2022 – ..."
+   },
+   "visual": "Tyrese Haliburton (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Meilleur passeur de la ligue en 2024.",
+   "dur": 2.8,
+   "card": {
+    "type": "stat",
+    "kicker": "2024",
+    "title": "MEILLEUR PASSEUR",
+    "tag": "de la ligue",
+    "en": "2024 assists leader"
+   },
+   "visual": "Tyrese Haliburton"
+  },
+  {
+   "id": "c2f2",
+   "text": "Et en 2025, il emmène Indiana en finale.",
+   "dur": 3.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2025",
+    "title": "LA FINALE",
+    "tag": "",
+    "en": "Led Indiana to the 2025 Finals"
+   },
+   "visual": "Tyrese Haliburton"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Reggie Miller.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "REGGIE MILLER",
+    "years": "1987 – 2005"
+   },
+   "visual": "Reggie Miller (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Dix-huit saisons. Un seul club.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "18 SAISONS",
+    "title": "UN SEUL CLUB",
+    "tag": "",
+    "en": "18 seasons, one team"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "n1f2",
+   "text": "8 points en moins de 9 secondes au Madison Square Garden.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1995",
+    "title": "8 POINTS",
+    "tag": "en 9 secondes",
+    "en": "8 points in 9 seconds"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et le meilleur marqueur de l'histoire des Pacers.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise all-time leading scorer"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Reggie Miller"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Reggie Miller"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Reggie Miller",
+   "Mel Daniels",
+   "Tyrese Haliburton"
+  ],
+  "action_photos": [
+   "Mel Daniels",
+   "Tyrese Haliburton",
+   "Reggie Miller"
+  ],
+  "team_logo": "Indiana Pacers"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Pacers ?\nMel Daniels, Tyrese Haliburton… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #pacers",
+  "tiktok": "Le n°1 de l'histoire des Pacers ? #nba #basket #les30franchises #pacers",
+  "youtube_title": "Le plus grand joueur de l'histoire des Pacers ?",
+  "youtube_description": "Les 30 franchises, épisode 23/30 : Indiana Pacers. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/pacers/eight-points-about-8-points-9-seconds",
+  "https://www.nba.com/history/legends/profiles/reggie-miller",
+  "https://www.espn.com/nba/story/_/id/14011816/mel-daniels-hall-fame-center-indiana-pacers-dies-age-71",
+  "https://www.nba.com/pacers/news/player-review-2025-tyrese-haliburton"
+ ]
+}

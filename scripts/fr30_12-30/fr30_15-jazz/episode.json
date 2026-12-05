@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 15,
+ "slug": "fr30_15-jazz",
+ "publish": "2026-12-10 21:00",
+ "header": "LES 30 FRANCHISES · 15/30",
+ "team": "Utah Jazz",
+ "voice_total_s": 46.1,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Plus de 36 000 points. Presque tous avec le même maillot.",
+   "dur": 4.1,
+   "card": {
+    "type": "title",
+    "title": "UTAH JAZZ"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire du Jazz ? Trois candidats.",
+   "dur": 4.4,
+   "card": {
+    "type": "title",
+    "title": "UTAH JAZZ :"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Rudy Gobert.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "RUDY GOBERT",
+    "years": "2013 – 2022"
+   },
+   "visual": "Rudy Gobert (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Trois fois défenseur de l'année avec Utah.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2018 · 2019 · 2021",
+    "title": "DÉFENSEUR DE L'ANNÉE",
+    "tag": "avec Utah",
+    "en": "3x Defensive Player of the Year"
+   },
+   "visual": "Rudy Gobert"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et trois fois All-Star.",
+   "dur": 1.9,
+   "card": {
+    "type": "stat",
+    "kicker": "3",
+    "title": "FOIS ALL-STAR",
+    "tag": "",
+    "en": "3x All-Star"
+   },
+   "visual": "Rudy Gobert"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : John Stockton.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "JOHN STOCKTON",
+    "years": "1984 – 2003"
+   },
+   "visual": "John Stockton (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Dix-neuf saisons. Un seul club.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "19 SAISONS",
+    "title": "UN SEUL CLUB",
+    "tag": "",
+    "en": "19 seasons, one team"
+   },
+   "visual": "John Stockton"
+  },
+  {
+   "id": "c2f2",
+   "text": "Recordman de l'histoire aux passes. Et aux interceptions.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "15 806",
+    "title": "PASSES",
+    "tag": "record NBA",
+    "en": "All-time leader in assists and steals"
+   },
+   "visual": "John Stockton"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Karl Malone.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "KARL MALONE",
+    "years": "1985 – 2003"
+   },
+   "visual": "Karl Malone (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Deux fois MVP, en 1997 et 1999.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "1997 · 1999",
+    "title": "MVP",
+    "tag": "2 fois",
+    "en": "2x MVP"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "n1f2",
+   "text": "36 928 points en carrière. Presque tous à Utah.",
+   "dur": 3.5,
+   "card": {
+    "type": "stat",
+    "kicker": "36 928",
+    "title": "POINTS",
+    "tag": "en carrière",
+    "en": "36,928 career points"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et deux finales avec Stockton.",
+   "dur": 2.4,
+   "card": {
+    "type": "stat",
+    "kicker": "1997 · 1998",
+    "title": "2 FINALES",
+    "tag": "",
+    "en": "2 Finals with Stockton"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Karl Malone"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Karl Malone"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Karl Malone",
+   "Rudy Gobert",
+   "John Stockton"
+  ],
+  "action_photos": [
+   "Rudy Gobert",
+   "John Stockton",
+   "Karl Malone"
+  ],
+  "team_logo": "Utah Jazz"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire du Jazz ?\nRudy Gobert, John Stockton… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #utahjazz",
+  "tiktok": "Le n°1 de l'histoire du Jazz ? #nba #basket #les30franchises #utahjazz",
+  "youtube_title": "Le plus grand joueur de l'histoire du Jazz ?",
+  "youtube_description": "Les 30 franchises, épisode 15/30 : Utah Jazz. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/players/m/malonka01.html",
+  "https://www.basketball-reference.com/leaders/ast_career.html",
+  "https://www.basketball-reference.com/players/g/goberru01.html"
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 13,
+ "slug": "fr30_13-suns",
+ "publish": "2026-12-08 21:00",
+ "header": "LES 30 FRANCHISES · 13/30",
+ "team": "Phoenix Suns",
+ "voice_total_s": 52.8,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Deux MVP de suite. Pour un meneur d'1 mètre 91.",
+   "dur": 3.5,
+   "card": {
+    "type": "title",
+    "title": "PHOENIX SUNS"
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Suns ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "PHOENIX SUNS :"
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Charles Barkley.",
+   "dur": 2.7,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "CHARLES BARKLEY",
+    "years": "1992 – 1996"
+   },
+   "visual": "Charles Barkley (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "En 1993, pour sa première saison à Phoenix, il est MVP.",
+   "dur": 4.0,
+   "card": {
+    "type": "stat",
+    "kicker": "1993",
+    "title": "MVP",
+    "tag": "première saison à Phoenix",
+    "en": "MVP in his first season in Phoenix"
+   },
+   "visual": "Charles Barkley"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et il emmène les Suns en finale, contre les Bulls de Jordan.",
+   "dur": 4.3,
+   "card": {
+    "type": "stat",
+    "kicker": "1993",
+    "title": "LA FINALE",
+    "tag": "contre les Bulls de Jordan",
+    "en": "Led Phoenix to the 1993 Finals"
+   },
+   "visual": "Charles Barkley"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Devin Booker.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "DEVIN BOOKER",
+    "years": "2015 – ..."
+   },
+   "visual": "Devin Booker (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "En 2017, à 20 ans, il met 70 points aux Celtics.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2017",
+    "title": "70 POINTS",
+    "tag": "à 20 ans",
+    "en": "70 points at age 20"
+   },
+   "visual": "Devin Booker"
+  },
+  {
+   "id": "c2f2",
+   "text": "Aujourd'hui, c'est le meilleur marqueur de l'histoire des Suns.",
+   "dur": 4.5,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise all-time leading scorer"
+   },
+   "visual": "Devin Booker"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Steve Nash.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "STEVE NASH",
+    "years": "1996 – 1998, 2004 – 2012"
+   },
+   "visual": "Steve Nash (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "MVP en 2005. Et encore MVP en 2006.",
+   "dur": 2.7,
+   "card": {
+    "type": "stat",
+    "kicker": "2005 · 2006",
+    "title": "MVP",
+    "tag": "2 fois de suite",
+    "en": "Back-to-back MVP"
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "n1f2",
+   "text": "Cinq fois meilleur passeur de la ligue avec Phoenix.",
+   "dur": 3.8,
+   "card": {
+    "type": "stat",
+    "kicker": "5 FOIS",
+    "title": "MEILLEUR PASSEUR",
+    "tag": "de la ligue",
+    "en": "5 assist titles in Phoenix"
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "n1f3",
+   "text": "Un meneur d'1 mètre 91, double MVP. Ça, c'est Nash.",
+   "dur": 3.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1,91 M",
+    "title": "DOUBLE MVP",
+    "tag": "",
+    "en": ""
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Steve Nash"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Steve Nash"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Steve Nash",
+   "Charles Barkley",
+   "Devin Booker"
+  ],
+  "action_photos": [
+   "Charles Barkley",
+   "Devin Booker",
+   "Steve Nash"
+  ],
+  "team_logo": "Phoenix Suns"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Suns ?\nCharles Barkley, Devin Booker… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #phoenixsuns",
+  "tiktok": "Le n°1 de l'histoire des Suns ? #nba #basket #les30franchises #phoenixsuns",
+  "youtube_title": "Le plus grand joueur de l'histoire des Suns ?",
+  "youtube_description": "Les 30 franchises, épisode 13/30 : Phoenix Suns. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/devin-booker-overtakes-walter-davis-becomes-suns-franchise-leader-in-points",
+  "https://www.nba.com/news/kia-nba-most-valuable-player-award-winners-phoenix-suns",
+  "https://www.basketball-reference.com/players/n/nashst01.html"
+ ]
+}

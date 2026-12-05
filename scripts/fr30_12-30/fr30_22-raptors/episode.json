@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 22,
+ "slug": "fr30_22-raptors",
+ "publish": "2026-12-17 21:00",
+ "header": "LES 30 FRANCHISES · 22/30",
+ "team": "Toronto Raptors",
+ "voice_total_s": 50.5,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Meilleur passeur, intercepteur et shooteur à 3 points du club.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "TORONTO RAPTORS"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Raptors ? Trois candidats.",
+   "dur": 4.7,
+   "card": {
+    "type": "title",
+    "title": "TORONTO RAPTORS :"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Vince Carter.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "VINCE CARTER",
+    "years": "1998 – 2004"
+   },
+   "visual": "Vince Carter (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Rookie de l'année en 1999.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1999",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "1999 Rookie of the Year"
+   },
+   "visual": "Vince Carter"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et le concours de dunks de l'an 2000. Légendaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2000",
+    "title": "CONCOURS DE DUNKS",
+    "tag": "",
+    "en": "2000 Dunk Contest"
+   },
+   "visual": "Vince Carter"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Kawhi Leonard.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "KAWHI LEONARD",
+    "years": "2018 – 2019"
+   },
+   "visual": "Kawhi Leonard (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Un tir au buzzer qui rebondit quatre fois sur le cercle.",
+   "dur": 4.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2019",
+    "title": "LE TIR",
+    "tag": "4 rebonds sur le cercle",
+    "en": "The four-bounce buzzer-beater"
+   },
+   "visual": "Kawhi Leonard"
+  },
+  {
+   "id": "c2f2",
+   "text": "Champion et MVP des finales. En une seule saison.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2019",
+    "title": "CHAMPION",
+    "tag": "+ MVP des finales",
+    "en": "Champion + Finals MVP in one season"
+   },
+   "visual": "Kawhi Leonard"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Kyle Lowry.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "KYLE LOWRY",
+    "years": "2012 – 2021"
+   },
+   "visual": "Kyle Lowry (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Six fois All-Star de suite.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "6 FOIS",
+    "title": "ALL-STAR",
+    "tag": "de suite",
+    "en": "6 straight All-Star games"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "n1f2",
+   "text": "Meilleur passeur, intercepteur et shooteur à 3 points de l'histoire du club.",
+   "dur": 5.4,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "PASSES · INTERS · 3 PTS",
+    "tag": "du club",
+    "en": "Franchise leader in assists, steals, threes"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et le premier titre des Raptors.",
+   "dur": 2.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2019",
+    "title": "LE 1ER TITRE",
+    "tag": "du club",
+    "en": "First title in franchise history"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Kyle Lowry"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Kyle Lowry"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Kyle Lowry",
+   "Vince Carter",
+   "Kawhi Leonard"
+  ],
+  "action_photos": [
+   "Vince Carter",
+   "Kawhi Leonard",
+   "Kyle Lowry"
+  ],
+  "team_logo": "Toronto Raptors"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Raptors ?\nVince Carter, Kawhi Leonard… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #wethenorth",
+  "tiktok": "Le n°1 de l'histoire des Raptors ? #nba #basket #les30franchises #wethenorth",
+  "youtube_title": "Le plus grand joueur de l'histoire des Raptors ?",
+  "youtube_description": "Les 30 franchises, épisode 22/30 : Toronto Raptors. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/raptors/news/kyle-lowry-announces-retirement",
+  "https://www.nba.com/news/top-5-all-time-toronto-raptors-steals-leaders",
+  "https://www.espn.com/nba/story/_/id/26735155/kawhi-ousts-sixers-unprecedented-shot"
+ ]
+}
