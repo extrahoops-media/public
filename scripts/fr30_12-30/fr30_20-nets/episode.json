@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 20,
+ "slug": "fr30_20-nets",
+ "publish": "2026-12-15 21:00",
+ "header": "LES 30 FRANCHISES · 20/30",
+ "team": "Brooklyn Nets",
+ "voice_total_s": 48.4,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "26 victoires. Il arrive. 52 victoires et la finale.",
+   "dur": 3.8,
+   "card": {
+    "type": "title",
+    "title": "BROOKLYN NETS"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Nets ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "BROOKLYN NETS :"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Brook Lopez.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "BROOK LOPEZ",
+    "years": "2008 – 2017"
+   },
+   "visual": "Brook Lopez (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Le meilleur marqueur de l'histoire des Nets.",
+   "dur": 3.3,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise all-time leading scorer"
+   },
+   "visual": "Brook Lopez"
+  },
+  {
+   "id": "c1f2",
+   "text": "Neuf saisons, du New Jersey jusqu'à Brooklyn.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "9 SAISONS",
+    "title": "NEW JERSEY → BROOKLYN",
+    "tag": "",
+    "en": "From New Jersey to Brooklyn"
+   },
+   "visual": "Brook Lopez"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Julius Erving.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "JULIUS ERVING",
+    "years": "1973 – 1976 (ABA)"
+   },
+   "visual": "Julius Erving (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Avant la NBA, les Nets jouaient en ABA. Docteur J leur offre deux titres.",
+   "dur": 5.2,
+   "card": {
+    "type": "stat",
+    "kicker": "1974 · 1976",
+    "title": "2 TITRES ABA",
+    "tag": "",
+    "en": "2 ABA titles"
+   },
+   "visual": "Julius Erving"
+  },
+  {
+   "id": "c2f2",
+   "text": "Et trois MVP en ABA.",
+   "dur": 1.7,
+   "card": {
+    "type": "stat",
+    "kicker": "3 FOIS",
+    "title": "MVP ABA",
+    "tag": "",
+    "en": "3x ABA MVP"
+   },
+   "visual": "Julius Erving"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Jason Kidd.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "JASON KIDD",
+    "years": "2001 – 2008"
+   },
+   "visual": "Jason Kidd (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "Avant son arrivée : 26 victoires. Sa première saison : 52.",
+   "dur": 4.2,
+   "card": {
+    "type": "stat",
+    "kicker": "2001",
+    "title": "26 → 52",
+    "tag": "victoires",
+    "en": "26 wins to 52"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "n1f2",
+   "text": "Et deux finales de suite.",
+   "dur": 2.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2002 · 2003",
+    "title": "2 FINALES",
+    "tag": "de suite",
+    "en": "Back-to-back Finals"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "n1f3",
+   "text": "Deuxième au vote du MVP en 2002.",
+   "dur": 2.5,
+   "card": {
+    "type": "stat",
+    "kicker": "2002",
+    "title": "2E AU VOTE MVP",
+    "tag": "",
+    "en": "MVP runner-up"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Jason Kidd"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Jason Kidd"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Jason Kidd",
+   "Brook Lopez",
+   "Julius Erving"
+  ],
+  "action_photos": [
+   "Brook Lopez",
+   "Julius Erving",
+   "Jason Kidd"
+  ],
+  "team_logo": "Brooklyn Nets"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Nets ?\nBrook Lopez, Julius Erving… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #brooklynnets",
+  "tiktok": "Le n°1 de l'histoire des Nets ? #nba #basket #les30franchises #brooklynnets",
+  "youtube_title": "Le plus grand joueur de l'histoire des Nets ?",
+  "youtube_description": "Les 30 franchises, épisode 20/30 : Brooklyn Nets. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/nets/news/2018/09/03/jason-kidd-and-the-nets-magical-2001-02-season-an-oral-history",
+  "https://www.nba.com/nets/news/2017/04/10/lopez-passes-williams-nets-all-time-leading-scorer",
+  "https://www.nba.com/nets/news/2018/09/12/nets-all-time-top-25-no-2-julius-erving"
+ ]
+}

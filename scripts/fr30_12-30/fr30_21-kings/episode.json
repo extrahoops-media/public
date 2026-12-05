@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 21,
+ "slug": "fr30_21-kings",
+ "publish": "2026-12-16 21:00",
+ "header": "LES 30 FRANCHISES · 21/30",
+ "team": "Sacramento Kings",
+ "voice_total_s": 49.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Triple-double de moyenne. 55 ans avant Westbrook.",
+   "dur": 3.6,
+   "card": {
+    "type": "title",
+    "title": "SACRAMENTO KINGS"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Kings ? Trois candidats.",
+   "dur": 4.5,
+   "card": {
+    "type": "title",
+    "title": "SACRAMENTO KINGS :"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Mitch Richmond.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "MITCH RICHMOND",
+    "years": "1991 – 1998"
+   },
+   "visual": "Mitch Richmond (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Six fois All-Star de suite avec Sacramento.",
+   "dur": 3.2,
+   "card": {
+    "type": "stat",
+    "kicker": "6 FOIS",
+    "title": "ALL-STAR",
+    "tag": "de suite",
+    "en": "6 straight All-Star games"
+   },
+   "visual": "Mitch Richmond"
+  },
+  {
+   "id": "c1f2",
+   "text": "MVP du All-Star Game en 1995.",
+   "dur": 2.3,
+   "card": {
+    "type": "stat",
+    "kicker": "1995",
+    "title": "MVP DU ALL-STAR GAME",
+    "tag": "",
+    "en": "1995 All-Star MVP"
+   },
+   "visual": "Mitch Richmond"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Chris Webber.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "CHRIS WEBBER",
+    "years": "1998 – 2005"
+   },
+   "visual": "Chris Webber (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "En 2002, 61 victoires. Record du club.",
+   "dur": 2.9,
+   "card": {
+    "type": "stat",
+    "kicker": "2002",
+    "title": "61 VICTOIRES",
+    "tag": "record du club",
+    "en": "61 wins, franchise record"
+   },
+   "visual": "Chris Webber"
+  },
+  {
+   "id": "c2f2",
+   "text": "Et une finale de conférence perdue au match 7 contre les Lakers.",
+   "dur": 4.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2002",
+    "title": "FINALE DE CONF.",
+    "tag": "match 7",
+    "en": "Game 7 of the West finals"
+   },
+   "visual": "Chris Webber"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Oscar Robertson.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "OSCAR ROBERTSON",
+    "years": "1960 – 1970 (Cincinnati)"
+   },
+   "visual": "Oscar Robertson (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 1962, le club joue à Cincinnati. Et lui tourne en triple-double de moyenne.",
+   "dur": 5.5,
+   "card": {
+    "type": "stat",
+    "kicker": "1962",
+    "title": "TRIPLE-DOUBLE",
+    "tag": "de moyenne",
+    "en": "Averaged a triple-double"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "n1f2",
+   "text": "MVP en 1964.",
+   "dur": 1.1,
+   "card": {
+    "type": "stat",
+    "kicker": "1964",
+    "title": "MVP",
+    "tag": "",
+    "en": "1964 MVP"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "n1f3",
+   "text": "Il faudra attendre 55 ans pour revoir ça.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "55 ANS",
+    "title": "AVANT WESTBROOK",
+    "tag": "",
+    "en": "55 years before Westbrook"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Oscar Robertson"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Oscar Robertson"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Oscar Robertson",
+   "Mitch Richmond",
+   "Chris Webber"
+  ],
+  "action_photos": [
+   "Mitch Richmond",
+   "Chris Webber",
+   "Oscar Robertson"
+  ],
+  "team_logo": "Sacramento Kings"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Kings ?\nMitch Richmond, Chris Webber… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #sacramentokings",
+  "tiktok": "Le n°1 de l'histoire des Kings ? #nba #basket #les30franchises #sacramentokings",
+  "youtube_title": "Le plus grand joueur de l'histoire des Kings ?",
+  "youtube_description": "Les 30 franchises, épisode 21/30 : Sacramento Kings. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/history/legends/profiles/oscar-robertson",
+  "https://www.nba.com/news/history-season-review-1961-62",
+  "https://www.nba.com/kings/history-mitch-richmond",
+  "https://www.nba.com/kings/blog/on-this-date-kings-history-kings-wcf"
+ ]
+}

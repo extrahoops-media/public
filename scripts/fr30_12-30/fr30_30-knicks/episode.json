@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 30,
+ "slug": "fr30_30-knicks",
+ "publish": "2026-12-25 21:00",
+ "header": "LES 30 FRANCHISES · 30/30",
+ "team": "New York Knicks",
+ "voice_total_s": 57.6,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "45 points dans le match du titre. Le premier depuis 1973.",
+   "dur": 4.1,
+   "card": {
+    "type": "title",
+    "title": "NEW YORK KNICKS"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Knicks ? Trois candidats.",
+   "dur": 4.6,
+   "card": {
+    "type": "title",
+    "title": "NEW YORK KNICKS :"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Patrick Ewing.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "PATRICK EWING",
+    "years": "1985 – 2000"
+   },
+   "visual": "Patrick Ewing (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Meilleur marqueur, rebondeur et contreur de l'histoire des Knicks.",
+   "dur": 4.8,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "POINTS · REBONDS · CONTRES",
+    "tag": "du club",
+    "en": "Franchise leader in points, rebounds, blocks"
+   },
+   "visual": "Patrick Ewing"
+  },
+  {
+   "id": "c1f2",
+   "text": "La finale en 1994. Mais jamais la bague.",
+   "dur": 3.0,
+   "card": {
+    "type": "stat",
+    "kicker": "1994",
+    "title": "LA FINALE",
+    "tag": "sans la bague",
+    "en": "1994 Finals, no ring"
+   },
+   "visual": "Patrick Ewing"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Willis Reed.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "WILLIS REED",
+    "years": "1964 – 1974"
+   },
+   "visual": "Willis Reed (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "En 1970 : MVP, MVP du All-Star Game et MVP des finales. Le premier de l'histoire.",
+   "dur": 5.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1970",
+    "title": "MVP x3",
+    "tag": "saison · All-Star · finales",
+    "en": "MVP, All-Star MVP, Finals MVP"
+   },
+   "visual": "Willis Reed"
+  },
+  {
+   "id": "c2f2",
+   "text": "Et ce match 7 où il entre blessé sur le parquet.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "1970",
+    "title": "LE RETOUR",
+    "tag": "blessé, match 7",
+    "en": "The Game 7 walkout"
+   },
+   "visual": "Willis Reed"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Jalen Brunson.",
+   "dur": 2.5,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "JALEN BRUNSON",
+    "years": "2022 – ..."
+   },
+   "visual": "Jalen Brunson (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En juin 2026, les Knicks sont champions. Leur premier titre depuis 1973.",
+   "dur": 5.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2026",
+    "title": "CHAMPION",
+    "tag": "1er titre depuis 1973",
+    "en": "First title since 1973"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "n1f2",
+   "text": "Brunson est MVP des finales. À l'unanimité.",
+   "dur": 3.2,
+   "card": {
+    "type": "stat",
+    "kicker": "2026",
+    "title": "MVP DES FINALES",
+    "tag": "à l'unanimité",
+    "en": "Unanimous Finals MVP"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "n1f3",
+   "text": "Avec 45 points dans le match du titre.",
+   "dur": 2.9,
+   "card": {
+    "type": "stat",
+    "kicker": "MATCH 5",
+    "title": "45 POINTS",
+    "tag": "dans le match du titre",
+    "en": "45 in the clincher"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "cta",
+   "text": "Dernier épisode. D'accord ? Et quelle série tu veux maintenant ? Dis-le en commentaire.",
+   "dur": 6.1,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Jalen Brunson"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "C'EST FINI",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Jalen Brunson"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Jalen Brunson",
+   "Patrick Ewing",
+   "Willis Reed"
+  ],
+  "action_photos": [
+   "Patrick Ewing",
+   "Willis Reed",
+   "Jalen Brunson"
+  ],
+  "team_logo": "New York Knicks"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Knicks ?\nPatrick Ewing, Willis Reed… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #knicks",
+  "tiktok": "Le n°1 de l'histoire des Knicks ? #nba #basket #les30franchises #knicks",
+  "youtube_title": "Le plus grand joueur de l'histoire des Knicks ?",
+  "youtube_description": "Les 30 franchises, épisode 30/30 : New York Knicks. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://africa.espn.com/nba/story/_/id/49056933/knicks-brunson-seals-finals-mvp-honors-45-points-game-5",
+  "https://www.thescore.com/nba/news/3553419/knicks-brunson-named-finals-mvp",
+  "https://www.basketball-reference.com/teams/NYK/leaders_career.html",
+  "https://www.nba.com/history/legends/profiles/willis-reed"
+ ]
+}

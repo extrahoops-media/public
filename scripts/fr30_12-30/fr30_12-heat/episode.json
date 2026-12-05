@@ -1,0 +1,218 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 12,
+ "slug": "fr30_12-heat",
+ "publish": "2026-12-07 21:00",
+ "header": "LES 30 FRANCHISES · 12/30",
+ "team": "Miami Heat",
+ "voice_total_s": 52.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Champion. MVP des finales. À 24 ans.",
+   "dur": 2.8,
+   "card": {
+    "type": "title",
+    "title": "MIAMI HEAT"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire du Heat ? Trois candidats.",
+   "dur": 4.4,
+   "card": {
+    "type": "title",
+    "title": "MIAMI HEAT :"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Alonzo Mourning.",
+   "dur": 2.7,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "ALONZO MOURNING",
+    "years": "1995 – 2002, 2005 – 2008"
+   },
+   "visual": "Alonzo Mourning (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "Deux fois défenseur de l'année, en 1999 et en 2000.",
+   "dur": 3.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1999 · 2000",
+    "title": "DÉFENSEUR DE L'ANNÉE",
+    "tag": "2 fois",
+    "en": "2x Defensive Player of the Year"
+   },
+   "visual": "Alonzo Mourning"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et en 2006, après une greffe de rein, il revient et gagne le titre.",
+   "dur": 4.8,
+   "card": {
+    "type": "stat",
+    "kicker": "2006",
+    "title": "CHAMPION",
+    "tag": "après une greffe de rein",
+    "en": "Champion after a kidney transplant"
+   },
+   "visual": "Alonzo Mourning"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : LeBron James.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "LEBRON JAMES",
+    "years": "2010 – 2014"
+   },
+   "visual": "LeBron James (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Quatre saisons à Miami. Quatre finales. Deux titres.",
+   "dur": 3.8,
+   "card": {
+    "type": "stat",
+    "kicker": "4 SAISONS",
+    "title": "4 FINALES",
+    "tag": "2 titres",
+    "en": "4 seasons, 4 Finals, 2 titles"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "c2f2",
+   "text": "MVP et MVP des finales, en 2012 et en 2013.",
+   "dur": 3.2,
+   "card": {
+    "type": "stat",
+    "kicker": "2012 · 2013",
+    "title": "MVP",
+    "tag": "+ MVP des finales",
+    "en": "MVP + Finals MVP, twice"
+   },
+   "visual": "LeBron James"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Dwyane Wade.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "DWYANE WADE",
+    "years": "2003 – 2016, 2018 – 2019"
+   },
+   "visual": "Dwyane Wade (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 2006, il porte Miami vers son premier titre. MVP des finales.",
+   "dur": 4.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2006",
+    "title": "MVP DES FINALES",
+    "tag": "à 24 ans",
+    "en": "Finals MVP, first title in team history"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "n1f2",
+   "text": "Trois titres au total, tous avec le Heat.",
+   "dur": 3.1,
+   "card": {
+    "type": "stat",
+    "kicker": "3",
+    "title": "TITRES",
+    "tag": "2006 · 2012 · 2013",
+    "en": "3 rings"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "n1f3",
+   "text": "Et le meilleur marqueur de l'histoire du club.",
+   "dur": 3.4,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "Franchise all-time leading scorer"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Dwyane Wade"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Dwyane Wade"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Dwyane Wade",
+   "Alonzo Mourning",
+   "LeBron James"
+  ],
+  "action_photos": [
+   "Alonzo Mourning",
+   "LeBron James",
+   "Dwyane Wade"
+  ],
+  "team_logo": "Miami Heat"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire du Heat ?\nAlonzo Mourning, LeBron James… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #miamiheat",
+  "tiktok": "Le n°1 de l'histoire du Heat ? #nba #basket #les30franchises #miamiheat",
+  "youtube_title": "Le plus grand joueur de l'histoire du Heat ?",
+  "youtube_description": "Les 30 franchises, épisode 12/30 : Miami Heat. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.basketball-reference.com/teams/MIA/leaders_career.html",
+  "https://www.nba.com/heat/history"
+ ]
+}

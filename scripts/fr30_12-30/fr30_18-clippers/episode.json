@@ -1,0 +1,219 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 18,
+ "slug": "fr30_18-clippers",
+ "publish": "2026-12-13 21:00",
+ "header": "LES 30 FRANCHISES · 18/30",
+ "team": "LA Clippers",
+ "voice_total_s": 51.0,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "De 2011 à 2017 : six saisons, six fois en playoffs.",
+   "dur": 3.8,
+   "card": {
+    "type": "title",
+    "title": "LA CLIPPERS"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Clippers ? Trois candidats.",
+   "dur": 4.8,
+   "card": {
+    "type": "title",
+    "title": "LA CLIPPERS :"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Bob McAdoo.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "BOB MCADOO",
+    "years": "1972 – 1976 (Buffalo)"
+   },
+   "visual": "Bob McAdoo (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "En 1975, il est MVP. Le club s'appelait encore les Buffalo Braves.",
+   "dur": 4.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1975",
+    "title": "MVP",
+    "tag": "Buffalo Braves",
+    "en": "1975 MVP with the Buffalo Braves"
+   },
+   "visual": "Bob McAdoo"
+  },
+  {
+   "id": "c1f2",
+   "text": "Trois titres de meilleur marqueur de suite.",
+   "dur": 3.2,
+   "card": {
+    "type": "stat",
+    "kicker": "3 FOIS",
+    "title": "MEILLEUR MARQUEUR",
+    "tag": "de suite",
+    "en": "3 straight scoring titles"
+   },
+   "visual": "Bob McAdoo"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Blake Griffin.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "BLAKE GRIFFIN",
+    "years": "2010 – 2018"
+   },
+   "visual": "Blake Griffin (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Rookie de l'année en 2011.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "2011",
+    "title": "ROOKIE DE L'ANNÉE",
+    "tag": "",
+    "en": "2011 Rookie of the Year"
+   },
+   "visual": "Blake Griffin"
+  },
+  {
+   "id": "c2f2",
+   "text": "La même année, il gagne le concours de dunks en sautant par-dessus une voiture.",
+   "dur": 5.6,
+   "card": {
+    "type": "stat",
+    "kicker": "2011",
+    "title": "LE SAUT",
+    "tag": "par-dessus une voiture",
+    "en": "Dunk contest over a car"
+   },
+   "visual": "Blake Griffin"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Chris Paul.",
+   "dur": 2.3,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "CHRIS PAUL",
+    "years": "2011 – 2017, 2025"
+   },
+   "visual": "Chris Paul (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "De 2011 à 2017, six saisons à LA. Six fois en playoffs.",
+   "dur": 4.0,
+   "card": {
+    "type": "stat",
+    "kicker": "6 SAISONS",
+    "title": "6 FOIS PLAYOFFS",
+    "tag": "",
+    "en": "6 seasons, 6 playoff trips"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "n1f2",
+   "text": "Deux fois meilleur passeur de la ligue.",
+   "dur": 3.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2014 · 2015",
+    "title": "MEILLEUR PASSEUR",
+    "tag": "de la ligue",
+    "en": "2 assist titles"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "n1f3",
+   "text": "Le cerveau de Lob City.",
+   "dur": 1.9,
+   "card": {
+    "type": "stat",
+    "kicker": "LOB CITY",
+    "title": "LE CHEF",
+    "tag": "",
+    "en": ""
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Chris Paul"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Chris Paul"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Chris Paul",
+   "Bob McAdoo",
+   "Blake Griffin"
+  ],
+  "action_photos": [
+   "Bob McAdoo",
+   "Blake Griffin",
+   "Chris Paul"
+  ],
+  "team_logo": "LA Clippers"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Clippers ?\nBob McAdoo, Blake Griffin… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #clippers",
+  "tiktok": "Le n°1 de l'histoire des Clippers ? #nba #basket #les30franchises #clippers",
+  "youtube_title": "Le plus grand joueur de l'histoire des Clippers ?",
+  "youtube_description": "Les 30 franchises, épisode 18/30 : LA Clippers. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/chris-paul-clippers-part-ways",
+  "https://www.nba.com/news/regular-season-kia-nba-most-valuable-player-award-winners-la-clippers",
+  "https://andscape.com/features/blake-griffin-jumps-over-a-kia-and-other-memories-from-the-2011-slam-dunk-contest/"
+ ]
+}

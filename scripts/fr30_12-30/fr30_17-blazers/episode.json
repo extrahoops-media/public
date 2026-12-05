@@ -1,0 +1,220 @@
+{
+ "series": "Les 30 franchises",
+ "episode": 17,
+ "slug": "fr30_17-blazers",
+ "publish": "2026-12-12 21:00",
+ "header": "LES 30 FRANCHISES · 17/30",
+ "team": "Portland Trail Blazers",
+ "voice_total_s": 47.8,
+ "lines": [
+  {
+   "id": "l01",
+   "text": "71 points en un match. Record du club.",
+   "dur": 2.9,
+   "card": {
+    "type": "title",
+    "title": "PORTLAND TRAIL BLAZERS"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "l02",
+   "text": "Le plus grand joueur de l'histoire des Blazers ? Trois candidats.",
+   "dur": 4.7,
+   "card": {
+    "type": "title",
+    "title": "PORTLAND TRAIL BLAZERS :"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "c1",
+   "text": "Premier candidat : Bill Walton.",
+   "dur": 2.4,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°1",
+    "name": "BILL WALTON",
+    "years": "1974 – 1978"
+   },
+   "visual": "Bill Walton (photo action)"
+  },
+  {
+   "id": "c1f1",
+   "text": "En 1977, champion et MVP des finales.",
+   "dur": 2.8,
+   "card": {
+    "type": "stat",
+    "kicker": "1977",
+    "title": "CHAMPION",
+    "tag": "+ MVP des finales",
+    "en": "1977 champion + Finals MVP"
+   },
+   "visual": "Bill Walton"
+  },
+  {
+   "id": "c1f2",
+   "text": "Et MVP l'année suivante.",
+   "dur": 2.0,
+   "card": {
+    "type": "stat",
+    "kicker": "1978",
+    "title": "MVP",
+    "tag": "",
+    "en": "1978 MVP"
+   },
+   "visual": "Bill Walton"
+  },
+  {
+   "id": "c2",
+   "text": "Deuxième candidat : Clyde Drexler.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "CANDIDAT N°2",
+    "name": "CLYDE DREXLER",
+    "years": "1983 – 1995"
+   },
+   "visual": "Clyde Drexler (photo action)"
+  },
+  {
+   "id": "c2f1",
+   "text": "Deux finales avec Portland, en 1990 et 1992.",
+   "dur": 3.3,
+   "card": {
+    "type": "stat",
+    "kicker": "1990 · 1992",
+    "title": "2 FINALES",
+    "tag": "",
+    "en": "2 Finals"
+   },
+   "visual": "Clyde Drexler"
+  },
+  {
+   "id": "c2f2",
+   "text": "Huit fois All-Star avec les Blazers.",
+   "dur": 2.8,
+   "card": {
+    "type": "stat",
+    "kicker": "8 FOIS",
+    "title": "ALL-STAR",
+    "tag": "avec Portland",
+    "en": "8x All-Star in Portland"
+   },
+   "visual": "Clyde Drexler"
+  },
+  {
+   "id": "tease",
+   "text": "Mais attends le numéro un.",
+   "dur": 2.1,
+   "card": {
+    "type": "stat",
+    "kicker": "MAIS ATTENDS",
+    "title": "LE N°1",
+    "tag": ""
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "n1",
+   "text": "Et le numéro un : Damian Lillard.",
+   "dur": 2.6,
+   "card": {
+    "type": "candidate",
+    "label": "LE N°1",
+    "name": "DAMIAN LILLARD",
+    "years": "2012 – 2023, 2025 – ..."
+   },
+   "visual": "Damian Lillard (photo action)"
+  },
+  {
+   "id": "n1f1",
+   "text": "En 2019, il élimine OKC sur un tir à plus de 11 mètres.",
+   "dur": 4.0,
+   "card": {
+    "type": "stat",
+    "kicker": "2019",
+    "title": "LE BUZZER",
+    "tag": "à 11 mètres",
+    "en": "Series-ending 37-footer"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "n1f2",
+   "text": "En 2023, 71 points. Record du club.",
+   "dur": 2.7,
+   "card": {
+    "type": "stat",
+    "kicker": "2023",
+    "title": "71 POINTS",
+    "tag": "record du club",
+    "en": "71 points, franchise record"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "n1f3",
+   "text": "Meilleur marqueur de l'histoire des Blazers. Et il est revenu.",
+   "dur": 4.5,
+   "card": {
+    "type": "stat",
+    "kicker": "N°1",
+    "title": "MARQUEUR DU CLUB",
+    "tag": "de tous les temps",
+    "en": "All-time leading scorer. And he came back"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "cta",
+   "text": "D'accord ? Sinon, donne ton choix en commentaire.",
+   "dur": 3.6,
+   "card": {
+    "type": "stat",
+    "kicker": "ET TOI ?",
+    "title": "TON CHOIX",
+    "tag": "en commentaire"
+   },
+   "visual": "Damian Lillard"
+  },
+  {
+   "id": "outro",
+   "text": "",
+   "dur": 2.5,
+   "card": {
+    "type": "outro",
+    "top": "30 FRANCHISES",
+    "sub": "1 PAR JOUR",
+    "tag": "abonne-toi",
+    "handle": "@extrahoops"
+   },
+   "visual": "Damian Lillard"
+  }
+ ],
+ "assets_needed": {
+  "cutouts": [
+   "Damian Lillard",
+   "Bill Walton",
+   "Clyde Drexler"
+  ],
+  "action_photos": [
+   "Bill Walton",
+   "Clyde Drexler",
+   "Damian Lillard"
+  ],
+  "team_logo": "Portland Trail Blazers"
+ },
+ "captions": {
+  "instagram_facebook": "Le plus grand joueur de l'histoire des Blazers ?\nBill Walton, Clyde Drexler… ou un autre ? Ton n°1 en commentaire.\n#extrahoops #nba #basket #les30franchises #ripcity",
+  "tiktok": "Le n°1 de l'histoire des Blazers ? #nba #basket #les30franchises #ripcity",
+  "youtube_title": "Le plus grand joueur de l'histoire des Blazers ?",
+  "youtube_description": "Les 30 franchises, épisode 17/30 : Portland Trail Blazers. Ton n°1 en commentaire. #nba #basket #shorts"
+ },
+ "sources": [
+  "https://www.nba.com/news/damian-lillard-scores-career-high-franchise-record-71-points-in-win-over-rockets",
+  "https://global.espn.com/nba/story/_/id/26592185/lillard-37-foot-buzzer-shot-last-word",
+  "https://www.opb.org/article/2026/10/13/damian-lillard-is-back-on-the-court-for-the-trail-blazers-with-something-to-prove/",
+  "https://www.nba.com/history/legends/profiles/bill-walton"
+ ]
+}
